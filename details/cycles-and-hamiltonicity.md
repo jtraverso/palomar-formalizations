@@ -56,4 +56,20 @@ Palomar: [PALOMAR-2026-10-29-000007](https://palomar-registry.org/entry.html?id=
 
 * K. Corrádi, A. Hajnal, *On the maximal number of independent circuits in a graph*, Acta Mathematica Academiae Scientiarum Hungaricae 14 (1963), 423–439. [doi:10.1007/BF01895727](https://doi.org/10.1007/BF01895727)
 
+## Robust expanders: spanning structures and Hamilton decompositions
+
+Palomar: [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) (version 1) · code: [jtraverso/overfull-criteria @ ce7f10c](https://github.com/jtraverso/overfull-criteria/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654)
+
+**What is proved.** Seven Lean results on robust expansion. Fixed-size vertex sampling preserves robust out-expansion with an explicit parameter and failure bound. The package also proves eventual Hamiltonicity for robust outexpanders of linear minimum semidegree, spanning vertex-disjoint paths for prescribed endpoint pairs, and spanning realizations of small layouts with a robust remainder. The other three results establish existence of approximate and exact Hamilton decompositions in regular robust digraphs, and of exact Hamilton decompositions in even-regular robust graphs.
+
+**Sources.**
+
+* A. Lo and V. Patel, *Hamilton cycles in sparse robustly expanding digraphs*, Theorem 1.3. [Free full text](https://arxiv.org/abs/1507.04472).
+* Y. Gao and S. Shan, *Linear arboricity of robust expanders*, Lemma 2.8 and Theorem 2.12. [Free full text](https://arxiv.org/abs/2405.18494).
+* A. Girão, B. Granet, D. Kühn, A. Lo and D. Osthus, *Path decompositions of tournaments*, Lemmas 7.3 and 14.3. [Free full text](https://arxiv.org/abs/2010.14158).
+* G. Chen, J. McDonald and S. Shan, *Towards the Overfull Conjecture II*, Lemmas 3.14 and 3.15 and Theorem 5.5. [Free full text](https://arxiv.org/abs/2607.02270).
+* D. Osthus and K. Staden, *Approximate Hamilton decompositions of robustly expanding regular digraphs*, Theorem 1.1. [Free full text](https://arxiv.org/abs/1206.2810).
+* D. Kühn and D. Osthus, *Hamilton decompositions of regular expanders: a proof of Kelly's conjecture for large tournaments*, Theorem 1.2. [Free full text](https://arxiv.org/abs/1202.6219).
+* D. Kühn and D. Osthus, *Hamilton decompositions of regular expanders: applications*, Theorem 1.2. [Free full text](https://arxiv.org/abs/1203.0659).
+
 [← Back to the list](../README.md)

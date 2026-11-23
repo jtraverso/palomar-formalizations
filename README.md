@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**116 entries:** 15 from my own research and 101 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**119 entries:** 17 from my own research and 102 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,6 +10,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 * [My own research](#my-own-research)
   * [Erdős Problem #81 series](#erdős-problem-81-series) (7)
+  * [Split clique partition gap series](#split-clique-partition-gap-series) (2)
   * [Triangle decompositions series](#triangle-decompositions-series) (4)
   * [Colbourn–Dinitz–Rosa series](#colbourndinitzrosa-series) (2)
   * [Latinons series](#latinons-series) (2)
@@ -18,7 +19,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (24)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (9)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (7)
-  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (4)
+  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (5)
   * [Matchings, factors and polyhedral combinatorics](#matchings-factors-and-polyhedral-combinatorics) (9)
   * [Extremal graph theory and Ramsey theory](#extremal-graph-theory-and-ramsey-theory) (5)
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (7)
@@ -46,6 +47,15 @@ Clique partitions of chordal graphs and split graphs (Erdős Problem #81). Serie
 | Paper VI — [Optimal Clique Partitions under Local Perturbations](details/own-research.md#optimal-clique-partitions-under-local-perturbations) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/preprints/PAPER_VI/01_manuscript/PAPER_VI_preprint_v1.0_en.pdf) | [10.5281/zenodo.23479507](https://doi.org/10.5281/zenodo.23479507) | [PALOMAR-2026-11-01-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000006&version=1) |
 | Research Note I — [From Realizability Certificates to the Erdős 81 Bound](details/own-research.md#two-application-notes-of-the-erdős-81-series-realizability-transfer-and-exact-chordal-stability) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/series_notes/NOTE_I_ERDOS81_TRANSFER/01_manuscript/ERDOS81_TRANSFER_NOTE_v1.0_en.pdf) | [10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) | [PALOMAR-2026-11-01-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000022&version=1) |
 | Research Note II — [Exact Stability for Nearly Extremal Chordal Clique Partitions](details/own-research.md#two-application-notes-of-the-erdős-81-series-realizability-transfer-and-exact-chordal-stability) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/series_notes/NOTE_II_CHORDAL_STABILITY/01_manuscript/CHORDAL_STABILITY_NOTE_v1.0_en.pdf) | [10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) | [PALOMAR-2026-11-01-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000022&version=1) |
+
+### Split clique partition gap series
+
+The difference between the integral and fractional edge-clique partition numbers of split graphs. Paper I constructs examples with a nearly quadratic gap, and Paper II proves stability under incomplete host assignments. Series repository [jtraverso/split-clique-partition-gap](https://github.com/jtraverso/split-clique-partition-gap).
+
+| Publication | PDF | DOI | Palomar |
+|---|---|---|---|
+| Paper I — [Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs](details/own-research.md#nearly-quadratic-additive-gaps-for-edge-clique-partitions-of-split-graphs) | [PDF](https://github.com/jtraverso/split-clique-partition-gap/blob/main/preprints/SPLITGAP/01_manuscript/split-gap-en.pdf) | [10.5281/zenodo.24408988](https://doi.org/10.5281/zenodo.24408988) (reserved) | [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) |
+| Paper II — [Stability of the Clique Partition Gap in Split Graphs](details/own-research.md#stability-of-the-clique-partition-gap-in-split-graphs) | [PDF](https://github.com/jtraverso/split-clique-partition-gap-ii/blob/main/preprints/SPLITGAPII/01_manuscript/split-gap-ii-en.pdf) | [10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) (public resolution unverified) | [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) |
 
 ### Triangle decompositions series
 
@@ -157,6 +167,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Dirac's theorem: k vertices of a k-connected graph lie on a common cycle](details/cycles-and-hamiltonicity.md#diracs-theorem-k-vertices-of-a-k-connected-graph-lie-on-a-common-cycle) | Dirac | — | [10.1002/mana.19600220107](https://doi.org/10.1002/mana.19600220107) | [PALOMAR-2026-10-18-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000011&version=1) |
 | [The Erdős–Pósa theorem for cycles](details/cycles-and-hamiltonicity.md#the-erdőspósa-theorem-for-cycles) | Erdős, Pósa | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/00E165DD4E460BE00867629661177985/S0008414X00039316a.pdf/div-class-title-on-independent-circuits-contained-in-a-graph-div.pdf) | [10.4153/CJM-1965-035-8](https://doi.org/10.4153/CJM-1965-035-8) | [PALOMAR-2026-10-20-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-20-000003&version=1) |
 | [The Corrádi–Hajnal theorem on vertex-disjoint cycles](details/cycles-and-hamiltonicity.md#the-corrádihajnal-theorem-on-vertex-disjoint-cycles) | Corrádi, Hajnal | — | [10.1007/BF01895727](https://doi.org/10.1007/BF01895727) | [PALOMAR-2026-10-29-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-29-000007&version=1) |
+| [Robust expanders: spanning structures and Hamilton decompositions](details/cycles-and-hamiltonicity.md#robust-expanders-spanning-structures-and-hamilton-decompositions) | Lo–Patel, Gao–Shan, Girão et al., Chen–McDonald–Shan, Osthus–Staden, Kühn–Osthus | [PDF (Chen–McDonald–Shan)](https://arxiv.org/pdf/2607.02270) | — | [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) |
 
 ### Matchings, factors and polyhedral combinatorics
 
