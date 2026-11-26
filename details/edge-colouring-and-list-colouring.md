@@ -220,18 +220,6 @@ Palomar: [PALOMAR-2026-11-07-000009](https://palomar-registry.org/entry.html?id=
 
 </details>
 
-## Overfull criteria for edge colouring (Plantholt; Chen–Cao; Cao–Chen–Jing–Shan), unified
-
-Palomar: [PALOMAR-2026-11-08-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000004&version=1) (version 1) · code: [jtraverso/overfull-criteria @ 2af917d](https://github.com/jtraverso/overfull-criteria/tree/2af917da6f41ebf2275c4ee4b21d5861e02fac49) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/palomar/PALOMAR-2026-11-08-000004-v1/2af917da6f41ebf2275c4ee4b21d5861e02fac49)
-
-**What is proved.** A thin wrapper that restates, in one vocabulary and with Mathlib definitions only, the overfull criteria proved in PALOMAR-2026-11-04-000016 and PALOMAR-2026-11-04-000009. class_two_iff_overfull_subgraph: a finite simple graph of even order n with 12 n ≤ 7 (3δ − Δ) is of class two (its line graph is not Δ-colourable) iff it has a Δ-overfull subgraph (odd order at least 3, more than Δ (|V(H)| − 1)/2 edges); this is Plantholt's criterion with Chetwynd–Hilton's 6/7. critical_overfull: a Δ-critical graph (connected, class two, every edge-deleted subgraph Δ-colourable) with 2n + 5δ ≤ 3Δ + 6 (Chen–Cao), or 3n + 7δ ≤ 4Δ + 10 (Cao–Chen–Jing–Shan, variant), or 3n + 7δ ≤ 4Δ + 17 and n + δ ≥ 27 (Cao–Chen–Jing–Shan) has odd order, is overfull (|E| > Δ ⌊n/2⌋), and so is a Δ-overfull subgraph of itself. The only new proof is the elementary step from overfullness to odd order at least 3 (degree sum) and the conversion to the subgraph form. Two statements; no definitions beyond Mathlib's.
-
-**Sources.**
-
-* Michael J. Plantholt, *Overfull conjecture for graphs with high minimum degree*, Journal of Graph Theory 47 (2004), 73–80: Theorem 1.2. [doi:10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013)
-* Yan Cao, Guantao Chen, Guangming Jing, Songling Shan, *The overfullness of graphs with small minimum degree and large maximum degree*, SIAM Journal on Discrete Mathematics 36 (2022), 2258–2270: Theorem 1.2. [free full text](https://arxiv.org/pdf/2105.05333) (arXiv)
-* Yonglei Chen, Yan Cao, *Short brooms in edge-chromatic critical graphs*, arXiv:2512.07252v2: Theorem 1.3. [free full text](https://arxiv.org/pdf/2512.07252) (arXiv)
-
 ## Walecki's decompositions of complete graphs into Hamiltonian cycles and paths
 
 Palomar: [PALOMAR-2026-11-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000007&version=1) (version 1) · code: [jtraverso/walecki-decompositions @ 5e8a6ea](https://github.com/jtraverso/walecki-decompositions/tree/5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e) · [archived copy](https://github.com/PalomarArchive/jtraverso--walecki-decompositions--15ec67c941b9/tree/palomar/PALOMAR-2026-11-08-000007-v1/5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e)
@@ -360,17 +348,5 @@ Palomar: [PALOMAR-2026-11-14-000002](https://palomar-registry.org/entry.html?id=
 
 * Narayanan N, Nandana K. Vasudevan, K. Somasundaram, *Elementary graphs are chromatic-choosable*, arXiv:2610.16258v1 (2026): Theorems 1.1 and 3.4, Lemmas 2.1–2.5, 3.3–3.8, Proposition 3.7. [free full text](https://arxiv.org/pdf/2610.16258) (arXiv)
 * Frédéric Maffray, Bruce A. Reed, *A description of claw-free perfect graphs*, J. Combin. Theory Ser. B 75 (1999), 134–156: Theorem 2, (i) ⇒ (iii), with Theorem 5 and the growth procedure of Section 5. [doi:10.1006/jctb.1998.1872](https://doi.org/10.1006/jctb.1998.1872) · [free full text](https://doi.org/10.1006/jctb.1998.1872)
-
-## Towards the Overfull Conjecture II in Lean
-
-Palomar: [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000003&version=1) (version 1) · code: [jtraverso/overfull-criteria @ 932d0cd](https://github.com/jtraverso/overfull-criteria/tree/932d0cd927c8e3f6d3993e76087363d122f2fdcb) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/palomar/PALOMAR-2026-11-24-000003-v1/932d0cd927c8e3f6d3993e76087363d122f2fdcb)
-
-**What is proved.** Chen, McDonald and Shan give two sufficient regimes for the overfull criterion. Theorem 1.3 covers sufficiently large robust expanders under linear maximum degree, weak Vizing adjacency and a bound on the number of vertices with large degree deficit. Theorem 1.4 gives the criterion for sufficiently large simple graphs of order $n$ with maximum degree $\Delta\ge (1+\varepsilon)n/2$, for each fixed $\varepsilon>0$. In these regimes the graph is $\Delta$-edge-colourable exactly when it has no $\Delta$-overfull subgraph. The registered declarations are `OverfullWork.CMSTrimmingRound.cms_theorem_1_3` and `OverfullWork.Gate8J.cms_theorem_1_4`.
-
-**Sources.**
-
-* Guantao Chen, Jessica McDonald and Songling Shan, *Towards the Overfull Conjecture II*, Theorems 1.3 and 1.4 and Sections 2–5. [free full text](https://arxiv.org/pdf/2607.02270v1)
-* Yan Cao and Guantao Chen, *On the average degree of edge chromatic critical graphs II*, the average-degree estimate used in Lemma 2.4. [doi:10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007)
-* Daniela Kühn and Deryk Osthus, *Hamilton decompositions of regular expanders: applications*, Theorem 1.2. [free full text](https://arxiv.org/pdf/1203.0659)
 
 [← Back to the list](../README.md)

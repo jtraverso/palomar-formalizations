@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**120 entries:** 17 from my own research and 103 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**121 entries:** 15 from my own research and 106 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,16 +10,15 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 * [My own research](#my-own-research)
   * [Erdős Problem #81 series](#erdős-problem-81-series) (7)
-  * [Split clique partition gap series](#split-clique-partition-gap-series) (2)
   * [Triangle decompositions series](#triangle-decompositions-series) (4)
   * [Colbourn–Dinitz–Rosa series](#colbourndinitzrosa-series) (2)
   * [Latinons series](#latinons-series) (2)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
-  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (25)
+  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (23)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (9)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (7)
-  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (5)
+  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (4)
   * [Matchings, factors and polyhedral combinatorics](#matchings-factors-and-polyhedral-combinatorics) (9)
   * [Extremal graph theory and Ramsey theory](#extremal-graph-theory-and-ramsey-theory) (5)
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (7)
@@ -27,6 +26,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (10)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
+  * [Recently registered](#recently-registered) (6)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -47,15 +47,6 @@ Clique partitions of chordal graphs and split graphs (Erdős Problem #81). Serie
 | Paper VI — [Optimal Clique Partitions under Local Perturbations](details/own-research.md#optimal-clique-partitions-under-local-perturbations) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/preprints/PAPER_VI/01_manuscript/PAPER_VI_preprint_v1.0_en.pdf) | [10.5281/zenodo.23479507](https://doi.org/10.5281/zenodo.23479507) | [PALOMAR-2026-11-01-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000006&version=1) |
 | Research Note I — [From Realizability Certificates to the Erdős 81 Bound](details/own-research.md#two-application-notes-of-the-erdős-81-series-realizability-transfer-and-exact-chordal-stability) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/series_notes/NOTE_I_ERDOS81_TRANSFER/01_manuscript/ERDOS81_TRANSFER_NOTE_v1.0_en.pdf) | [10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) | [PALOMAR-2026-11-01-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000022&version=1) |
 | Research Note II — [Exact Stability for Nearly Extremal Chordal Clique Partitions](details/own-research.md#two-application-notes-of-the-erdős-81-series-realizability-transfer-and-exact-chordal-stability) | [PDF](https://github.com/jtraverso/erdos-81-chordal-clique-partitions/blob/main/series_notes/NOTE_II_CHORDAL_STABILITY/01_manuscript/CHORDAL_STABILITY_NOTE_v1.0_en.pdf) | [10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) | [PALOMAR-2026-11-01-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000022&version=1) |
-
-### Split clique partition gap series
-
-The difference between the integral and fractional edge-clique partition numbers of split graphs. Paper I constructs examples with a nearly quadratic gap, and Paper II proves stability under incomplete host assignments. Series repository [jtraverso/split-clique-partition-gap](https://github.com/jtraverso/split-clique-partition-gap).
-
-| Publication | PDF | DOI | Palomar |
-|---|---|---|---|
-| Paper I — [Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs](details/own-research.md#nearly-quadratic-additive-gaps-for-edge-clique-partitions-of-split-graphs) | [PDF](https://github.com/jtraverso/split-clique-partition-gap/blob/main/preprints/SPLITGAP/01_manuscript/split-gap-en.pdf) | [10.5281/zenodo.24408988](https://doi.org/10.5281/zenodo.24408988) (reserved) | [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) |
-| Paper II — [Stability of the Clique Partition Gap in Split Graphs](details/own-research.md#stability-of-the-clique-partition-gap-in-split-graphs) | [PDF](https://github.com/jtraverso/split-clique-partition-gap-ii/blob/main/preprints/SPLITGAPII/01_manuscript/split-gap-ii-en.pdf) | [10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) (public resolution unverified) | [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) |
 
 ### Triangle decompositions series
 
@@ -122,7 +113,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [Overfullness of critical graphs with small minimum degree (Cao–Chen–Jing–Shan; Chen–Cao)](details/edge-colouring-and-list-colouring.md#overfullness-of-critical-graphs-with-small-minimum-degree-caochenjingshan-chencao) | Cao et al. | [PDF](https://arxiv.org/pdf/2105.05333) | — | [PALOMAR-2026-11-04-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-04-000009&version=2) (v2) |
 | [Plantholt's overfull criterion for graphs of high minimum degree, with 1-factorization theorems for dense regular graphs (6/7 and 11/12)](details/edge-colouring-and-list-colouring.md#plantholts-overfull-criterion-for-graphs-of-high-minimum-degree-with-1-factorization-theorems-for-dense-regular-graphs-67-and-1112) | Plantholt | [PDF](https://doi.org/10.1016/0012-365x(89)90082-4) | [10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013) | [PALOMAR-2026-11-04-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-04-000016&version=2) (v2) |
 | [Thomassen: exponentially many 5-list-colourings of planar graphs](details/edge-colouring-and-list-colouring.md#thomassen-exponentially-many-5-list-colourings-of-planar-graphs) | Thomassen | [PDF](https://www.sciencedirect.com/science/article/pii/S0095895606001055/pdf) | [10.1016/j.jctb.2006.09.002](https://doi.org/10.1016/j.jctb.2006.09.002) | [PALOMAR-2026-11-07-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000009&version=1) |
-| [Overfull criteria for edge colouring (Plantholt; Chen–Cao; Cao–Chen–Jing–Shan), unified](details/edge-colouring-and-list-colouring.md#overfull-criteria-for-edge-colouring-plantholt-chencao-caochenjingshan-unified) | Plantholt | [PDF](https://arxiv.org/pdf/2105.05333) | [10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013) | [PALOMAR-2026-11-08-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000004&version=1) |
 | [Walecki's decompositions of complete graphs into Hamiltonian cycles and paths](details/edge-colouring-and-list-colouring.md#waleckis-decompositions-of-complete-graphs-into-hamiltonian-cycles-and-paths) | Lucas | — | — | [PALOMAR-2026-11-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000007&version=1) |
 | [Fournier's theorem: graphs whose maximum-degree vertices induce a forest are of class one](details/edge-colouring-and-list-colouring.md#fourniers-theorem-graphs-whose-maximum-degree-vertices-induce-a-forest-are-of-class-one) | Fournier | — | — | [PALOMAR-2026-11-08-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000009&version=1) |
 | [Chetwynd–Hilton 1989: regular graphs of degree at least ½(√7 − 1)|V| are 1-factorizable](details/edge-colouring-and-list-colouring.md#chetwyndhilton-1989-regular-graphs-of-degree-at-least-½7--1v-are-1-factorizable) | Chetwynd, Hilton | [PDF](https://doi.org/10.1016/0012-365x(89)90082-4) | [10.1016/0012-365X(89)90082-4](https://doi.org/10.1016/0012-365X(89)90082-4) | [PALOMAR-2026-11-12-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000006&version=1) |
@@ -132,7 +122,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [Asymptotic 1-factorization of dense regular graphs (Perković–Reed, via Vaughan)](details/edge-colouring-and-list-colouring.md#asymptotic-1-factorization-of-dense-regular-graphs-perkovićreed-via-vaughan) | Perković, Reed | [PDF](https://www.sciencedirect.com/science/article/pii/S0012365X96002026/pdf) | [10.1016/S0012-365X(96)00202-6](https://doi.org/10.1016/S0012-365X(96)00202-6) | [PALOMAR-2026-11-12-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000014&version=1) |
 | [Plantholt–Shan: the overfull conjecture for graphs of minimum degree at least (1 + ε) n](details/edge-colouring-and-list-colouring.md#plantholtshan-the-overfull-conjecture-for-graphs-of-minimum-degree-at-least-1--ε-n) | Plantholt, Shan | [PDF](https://arxiv.org/pdf/2105.05286) | [10.1137/0110037](https://doi.org/10.1137/0110037) | [PALOMAR-2026-11-12-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000016&version=2) (v2) |
 | [Elementary graphs are chromatic-choosable](details/edge-colouring-and-list-colouring.md#elementary-graphs-are-chromatic-choosable) | N, Vasudevan, Somasundaram | [PDF](https://arxiv.org/pdf/2610.16258) | [10.1006/jctb.1998.1872](https://doi.org/10.1006/jctb.1998.1872) | [PALOMAR-2026-11-14-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000002&version=1) |
-| [Towards the Overfull Conjecture II in Lean](details/edge-colouring-and-list-colouring.md#towards-the-overfull-conjecture-ii-in-lean) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270v1) | — | [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000003&version=1) |
 
 ### Planarity, minors and graph classes
 
@@ -168,7 +157,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [Dirac's theorem: k vertices of a k-connected graph lie on a common cycle](details/cycles-and-hamiltonicity.md#diracs-theorem-k-vertices-of-a-k-connected-graph-lie-on-a-common-cycle) | Dirac | — | [10.1002/mana.19600220107](https://doi.org/10.1002/mana.19600220107) | [PALOMAR-2026-10-18-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000011&version=1) |
 | [The Erdős–Pósa theorem for cycles](details/cycles-and-hamiltonicity.md#the-erdőspósa-theorem-for-cycles) | Erdős, Pósa | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/00E165DD4E460BE00867629661177985/S0008414X00039316a.pdf/div-class-title-on-independent-circuits-contained-in-a-graph-div.pdf) | [10.4153/CJM-1965-035-8](https://doi.org/10.4153/CJM-1965-035-8) | [PALOMAR-2026-10-20-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-20-000003&version=1) |
 | [The Corrádi–Hajnal theorem on vertex-disjoint cycles](details/cycles-and-hamiltonicity.md#the-corrádihajnal-theorem-on-vertex-disjoint-cycles) | Corrádi, Hajnal | — | [10.1007/BF01895727](https://doi.org/10.1007/BF01895727) | [PALOMAR-2026-10-29-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-29-000007&version=1) |
-| [Robust expanders: spanning structures and Hamilton decompositions](details/cycles-and-hamiltonicity.md#robust-expanders-spanning-structures-and-hamilton-decompositions) | Lo–Patel, Gao–Shan, Girão et al., Chen–McDonald–Shan, Osthus–Staden, Kühn–Osthus | [PDF (Chen–McDonald–Shan)](https://arxiv.org/pdf/2607.02270) | — | [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) |
 
 ### Matchings, factors and polyhedral combinatorics
 
@@ -253,6 +241,17 @@ Grouped by subject. **Authors** are those of the main source.
 | [The three squares theorem (Gauss–Legendre)](details/number-theory.md#the-three-squares-theorem-gausslegendre) | Gauss | — | — | [PALOMAR-2026-11-07-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000011&version=1) |
 | [Duke–Schulze-Pillot bounds and squarefree three squares in fixed caps (H1)](details/number-theory.md#dukeschulze-pillot-bounds-and-squarefree-three-squares-in-fixed-caps-h1) | Duke, Schulze-Pillot | — | [10.1007/BF01234411](https://doi.org/10.1007/BF01234411) | [PALOMAR-2026-11-07-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000007&version=3) (v3) |
 | [Four squares in caps, and Jacobi's four-square theorem for odd N](details/number-theory.md#four-squares-in-caps-and-jacobis-four-square-theorem-for-odd-n) | Andrews, Ekhad, Zeilberger | [PDF](https://arxiv.org/pdf/math/9206203) | — | [PALOMAR-2026-11-08-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000002&version=1) |
+
+### Recently registered
+
+| Result | Authors | Paper | DOI | Palomar |
+|---|---|---|---|---|
+| [Overfull criteria for edge colouring (Plantholt; Chen–Cao; Cao–Chen–Jing–Shan), unified](details/recently-registered.md#overfull-criteria-for-edge-colouring-plantholt-chencao-caochenjingshan-unified) | Plantholt | [PDF](https://arxiv.org/pdf/2105.05333) | [10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013) | [PALOMAR-2026-11-08-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000004&version=1) |
+| [Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs](details/recently-registered.md#nearly-quadratic-additive-gaps-for-edge-clique-partitions-of-split-graphs) | Gianini | — | — | [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) |
+| [Robust expanders: spanning structures and Hamilton decompositions](details/recently-registered.md#robust-expanders-spanning-structures-and-hamilton-decompositions) | Lo, Patel | [PDF](https://arxiv.org/pdf/1507.04472) | — | [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) |
+| [Stability of the Clique Partition Gap in Split Graphs](details/recently-registered.md#stability-of-the-clique-partition-gap-in-split-graphs) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24452724) | [10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) | [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) |
+| [Towards the Overfull Conjecture II in Lean](details/recently-registered.md#towards-the-overfull-conjecture-ii-in-lean) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270) | [10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) | [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000003&version=1) |
+| [Physical host recovery and gap preservation after random crossing-edge deletions](details/recently-registered.md#physical-host-recovery-and-gap-preservation-after-random-crossing-edge-deletions) |  | — | — | [PALOMAR-2026-11-26-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000005&version=1) |
 
 ## Notes
 

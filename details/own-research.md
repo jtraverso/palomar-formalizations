@@ -101,27 +101,6 @@ Palomar: [PALOMAR-2026-11-01-000022](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *From realizability certificates to the Erdős 81 bound*, Erdős #81 series, research note I, version 1.0 (18 October 2026); formal companion v0.4 (the six public interfaces of §3). In github.com/jtraverso/erdos-81-chordal-clique-partitions (series_notes/NOTE_I_ERDOS81_TRANSFER). [doi:10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) · [free full text](https://doi.org/10.5281/zenodo.23458871) (Zenodo)
 * Juan Pablo Traverso Gianini, *Exact stability for nearly extremal chordal clique partitions*, Erdős #81 series, research note II, version 1.0 (18 October 2026); formal companion v0.3 (public endpoint eventual_root_stability). In github.com/jtraverso/erdos-81-chordal-clique-partitions (series_notes/NOTE_II_CHORDAL_STABILITY). [doi:10.5281/zenodo.23458871](https://doi.org/10.5281/zenodo.23458871) · [free full text](https://doi.org/10.5281/zenodo.23458871) (Zenodo)
 
-## Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs
-
-Palomar: [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap @ ccb5444](https://github.com/jtraverso/split-clique-partition-gap/tree/ccb5444b2ecdff9de1d6221133633a25a224953d) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap--6582873a5c40/tree/ccb5444b2ecdff9de1d6221133633a25a224953d)
-
-**What is proved.** For every sufficiently large $n$, some split graph on exactly $n$ vertices remains connected after removal of fewer than $\lceil n/5\rceil$ vertices. Its integral edge-clique partition number exceeds the fractional optimum by at least
-`k n² (log n)^(−5/2) exp(−2√(log(24/7) log n))` for an absolute constant $k>0$. The same lower bound holds when the fractional optimum is restricted to cliques of order at most four. The proof starts from a finite triangle-packing obstruction, extends it to affine blocks with a signed weight estimate, and realizes the residual gap through host assignments.
-
-**Sources.**
-
-* Juan Pablo Traverso Gianini, *Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs*, split clique partition gap series, Paper I, preprint 1.0 (November 2026). [PDF](https://github.com/jtraverso/split-clique-partition-gap/blob/main/preprints/SPLITGAP/01_manuscript/split-gap-en.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2611.edge-clique-partition-split-graphs).
-
-## Stability of the Clique Partition Gap in Split Graphs
-
-Palomar: [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap-ii @ cf86a53](https://github.com/jtraverso/split-clique-partition-gap-ii/tree/cf86a53a6aa6e6db6b5e55c36381edbeb80ec200) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap-ii--7ea79274f46e/tree/cf86a53a6aa6e6db6b5e55c36381edbeb80ec200)
-
-**What is proved.** When the host neighbourhoods are independent in the residual core graph, a proper assignment that leaves $L$ required pairs uncovered realizes the residual packing gap to within $2L$. Deleting $q$ crossing edges from a complete assignment changes the integral–fractional gap by at most $2q$. The third registered result bounds the gap with at least $2c$ hosts, where $c$ is the core order, by twice the sum over core vertices of their host omissions beyond $\lfloor c/2\rfloor$. The three statements are registered as `gap_stability_of_partial_assignment`, `gap_stability_after_cross_deletions`, and `series_gap_le_of_vertex_excess` in `SplitGapIIRegistry`.
-
-**Sources.**
-
-* Juan Pablo Traverso Gianini, *Stability of the Clique Partition Gap in Split Graphs*, split clique partition gap series, Paper II, preprint 1.0 (November 2026). [PDF](https://github.com/jtraverso/split-clique-partition-gap-ii/blob/main/preprints/SPLITGAPII/01_manuscript/split-gap-ii-en.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2611.clique-partition-gap-split-graphs).
-
 ## The Nash–Williams triangle-decomposition theorem
 
 Palomar: [PALOMAR-2026-10-21-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000009&version=1) (version 1) · code: [jtraverso/nash-williams-lean @ 2603197](https://github.com/jtraverso/nash-williams-lean/tree/2603197abdbf0a600ec663f6f046f70fbd209d4a) · [archived copy](https://github.com/PalomarArchive/jtraverso--nash-williams-lean--252fc7828395/tree/palomar/PALOMAR-2026-10-21-000009-v1/2603197abdbf0a600ec663f6f046f70fbd209d4a)
