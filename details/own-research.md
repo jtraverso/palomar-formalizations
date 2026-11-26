@@ -227,6 +227,48 @@ Palomar: [PALOMAR-2026-11-16-000019](https://palomar-registry.org/entry.html?id=
 
 </details>
 
+## Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs
+
+Palomar: [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap @ ccb5444](https://github.com/jtraverso/split-clique-partition-gap/tree/ccb5444b2ecdff9de1d6221133633a25a224953d) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap--6582873a5c40/tree/ccb5444b2ecdff9de1d6221133633a25a224953d)
+
+**What is proved.** For all sufficiently large n there is an n-vertex split graph that stays connected after removing any set of fewer than ceiling(n/5) vertices. Its exact edge-clique partition number exceeds the fractional optimum by at least a positive constant times n^2 (log n)^(-5/2) times exp(-2 sqrt(log(24/7) log n)). The same lower bound holds with the fractional optimum restricted to cliques of order at most four. The construction combines a local triangle-packing obstruction, a signed weight estimate on affine blocks, and host assignments in a split graph.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs*, https://github.com/jtraverso/split-clique-partition-gap/tree/45a332df5197146f0fb576fb5fdef77e4303a785/preprints/SPLITGAP.
+
+## Stability of the Clique Partition Gap in Split Graphs
+
+Palomar: [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap-ii @ cf86a53](https://github.com/jtraverso/split-clique-partition-gap-ii/tree/cf86a53a6aa6e6db6b5e55c36381edbeb80ec200) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap-ii--7ea79274f46e/tree/cf86a53a6aa6e6db6b5e55c36381edbeb80ec200)
+
+**What is proved.** In a finite split graph whose host neighborhoods are independent in the residual core graph, a proper assignment missing L required pairs realizes the residual integral-fractional packing gap to within 2L. Deleting q crossing edges from a complete assignment changes the gap by at most 2q. For a split presentation with core size c and at least 2c hosts, the gap is at most twice the sum of endpoint omissions in excess of floor(c/2).
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Stability of the Clique Partition Gap in Split Graphs*, Split Gap II, preprint 1.0, Theorem 1, Corollary 5 and Corollary 8 (equation 10). [doi:10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) · [free full text](https://doi.org/10.5281/zenodo.24452724) (Zenodo)
+
+<details><summary>Background references</summary>
+
+* Juan Pablo Traverso Gianini, *Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs*, Split Gap I, Lemma 2.1. [doi:10.5281/zenodo.24408988](https://doi.org/10.5281/zenodo.24408988) · [free full text](https://doi.org/10.5281/zenodo.24408988) (Zenodo)
+
+</details>
+
+## Physical host recovery and gap preservation after random crossing-edge deletions
+
+Palomar: [PALOMAR-2026-11-26-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000005&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap @ 211344a](https://github.com/jtraverso/split-clique-partition-gap/tree/211344a482c4f94fc8b3101cf039f10827180b96) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap--6582873a5c40/tree/palomar/PALOMAR-2026-11-26-000005-v1/211344a482c4f94fc8b3101cf039f10827180b96)
+
+**What is proved.** At every sufficiently large order n, we construct a split graph with an integral–fractional clique-partition gap of order at least (pn)^(3/2). If p^2 n exceeds an explicit constant times log n, independent survival of crossing edges with probability p leaves, with probability at least 1 - 2 n^(-8), both a complete physical reassignment and the same gap. The accompanying bipartite lemma explicitly chooses each host from its own surviving list.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Recovering Host-Triangle Decompositions after Random Deletions in Split Graphs*, Split Gap III, preprint 1.0, Sections 3–4 and 7 (bipartite recovery and fixed-probability background).
+
+<details><summary>Background references</summary>
+
+* Juan Pablo Traverso Gianini, *Stability of the Clique Partition Gap in Split Graphs*, Split Gap II, Theorem 1 (exact transfer when all requests are assigned). [doi:10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) · [free full text](https://doi.org/10.5281/zenodo.24452724) (Zenodo)
+
+</details>
+
 ## Entropy and large deviations for Latin squares
 
 Palomar: [PALOMAR-2026-11-17-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-17-000016&version=1) (version 1) · code: [jtraverso/latinon-entropy-ldp-lean @ ec7025d](https://github.com/jtraverso/latinon-entropy-ldp-lean/tree/ec7025d0ecc2292292f3928183e9f03db420f379) · [archived copy](https://github.com/PalomarArchive/jtraverso--latinon-entropy-ldp-lean--62688703585a/tree/palomar/PALOMAR-2026-11-17-000016-v1/ec7025d0ecc2292292f3928183e9f03db420f379)

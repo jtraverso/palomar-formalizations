@@ -2,6 +2,22 @@
 
 [← Back to the list](../README.md)
 
+## Robust expanders: spanning structures and Hamilton decompositions
+
+Palomar: [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) (version 1) · code: [jtraverso/overfull-criteria @ ce7f10c](https://github.com/jtraverso/overfull-criteria/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654)
+
+**What is proved.** Seven Lean results on robust expansion. Fixed-cardinality sampling preserves robust out-expansion with an explicit expansion parameter and failure bound. Sufficiently large robust outexpanders of linear minimum semidegree have a Hamilton cycle. Robust graphs of linear minimum degree admit spanning vertex-disjoint paths between prescribed pairs. Almost regular robust graphs admit edge-disjoint realizations of small layouts with a robust remainder. The final three results prove approximate and exact Hamilton decompositions for regular digraphs and exact Hamilton decompositions for even-regular graphs.
+
+**Sources.**
+
+* Allan Lo, Viresh Patel, *Hamilton cycles in sparse robustly expanding digraphs*, Theorem 1.3, the Hamilton cycle conclusion at an eventual threshold for fixed parameters and linear minimum semidegree. [free full text](https://arxiv.org/pdf/1507.04472) (arXiv)
+* Yuping Gao, Songling Shan, *Linear arboricity of robust expanders*, Lemma 2.8 and Theorem 2.12. [free full text](https://arxiv.org/pdf/2405.18494) (arXiv)
+* António Girão, Bertille Granet, Daniela Kühn, Allan Lo, Deryk Osthus, *Path decompositions of tournaments*, Lemmas 7.3 and 14.3. [free full text](https://arxiv.org/pdf/2010.14158) (arXiv)
+* Guantao Chen, Jessica McDonald, Songling Shan, *Towards the Overfull Conjecture II*, Lemmas 3.14 and 3.15 and Theorem 5.5. [free full text](https://arxiv.org/pdf/2607.02270) (arXiv)
+* Deryk Osthus, Katherine Staden, *Approximate Hamilton decompositions of robustly expanding regular digraphs*, Theorem 1.1, existence conclusion. [free full text](https://arxiv.org/pdf/1206.2810) (arXiv)
+* Daniela Kühn, Deryk Osthus, *Hamilton decompositions of regular expanders: a proof of Kelly's conjecture for large tournaments*, Theorem 1.2, existence of directed Hamilton decompositions. [free full text](https://arxiv.org/pdf/1202.6219) (arXiv)
+* Daniela Kühn, Deryk Osthus, *Hamilton decompositions of regular expanders: applications*, Theorem 1.2, equivalently CMS Theorem 5.5 in the even-degree case. [free full text](https://arxiv.org/pdf/1203.0659) (arXiv)
+
 ## Chvátal's and Pósa's degree conditions for Hamiltonian cycles
 
 Palomar: [PALOMAR-2026-10-18-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000001&version=1) (version 1) · code: [jtraverso/chvatal-posa-hamiltonian @ 6be0ebd](https://github.com/jtraverso/chvatal-posa-hamiltonian/tree/6be0ebda7b457b85ad400f6d7f92ad156d6e7712) · [archived copy](https://github.com/PalomarArchive/jtraverso--chvatal-posa-hamiltonian--3158a08a16e2/tree/palomar/PALOMAR-2026-10-18-000001-v1/6be0ebda7b457b85ad400f6d7f92ad156d6e7712)
