@@ -119,6 +119,35 @@ Palomar: [PALOMAR-2026-10-21-000009](https://palomar-registry.org/entry.html?id=
 
 </details>
 
+## Robust absorption for typed triangles (Triangle decompositions II)
+
+Palomar: [PALOMAR-2026-10-23-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000013&version=1) (version 1) · code: [jtraverso/typed-triangle-absorption @ 673c6d4](https://github.com/jtraverso/typed-triangle-absorption/tree/673c6d4118b5679783bafa7606fd2c611161a254) · [archived copy](https://github.com/PalomarArchive/jtraverso--typed-triangle-absorption--055c1b37404f/tree/palomar/PALOMAR-2026-10-23-000013-v1/673c6d4118b5679783bafa7606fd2c611161a254)
+
+**What is proved.** Typed triangle decomposition results from Paper II: a typical-host theorem under three-step links for four-label families; its nearly complete and balanced deductions with explicit type-weight hypotheses; a semidense two-label mixed-triangle theorem; a computer-assisted typical-host theorem for every admissible four-label family; and a terminal absorber obtained from a bounded signed certificate and explicit physical hinge supply. Divisibility includes global edge counts and local degree profiles. The typical-host hypotheses are retained; the result is not asserted for arbitrary divisible hosts. The repository contains the substantive proof development, including the finite family census and conserved-family constructions, with a small independent Mathlib-only Challenge.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Triangle decompositions II: Robust absorption for typed triangles*, Preprint 1.0, 20 October 2026; Theorems A–D, balanced consequence of B and Lemma SC. [doi:10.5281/zenodo.23502224](https://doi.org/10.5281/zenodo.23502224) · [free full text](https://doi.org/10.5281/zenodo.23502224) (Zenodo)
+
+<details><summary>Background references</summary>
+
+* Peter Keevash, *The existence of designs II*, arXiv:1802.05900, Theorem 3.1. [doi:10.48550/arXiv.1802.05900](https://doi.org/10.48550/arXiv.1802.05900) · [free full text](https://arxiv.org/pdf/1802.05900) (arXiv)
+* Michelle Delcourt, Luke Postle, *Refined Absorption: A New Proof of the Existence Conjecture*, arXiv:2402.17855. [doi:10.48550/arXiv.2402.17855](https://doi.org/10.48550/arXiv.2402.17855) · [free full text](https://arxiv.org/pdf/2402.17855) (arXiv)
+* Michelle Delcourt, Luke Postle, *A Proof of Nash-Williams' Conjecture*, arXiv:2606.11178, partitioned residual applications. [doi:10.48550/arXiv.2606.11178](https://doi.org/10.48550/arXiv.2606.11178) · [free full text](https://arxiv.org/pdf/2606.11178) (arXiv)
+* Ben Barber, Daniela Kühn, Allan Lo, Deryk Osthus, Amelia Taylor, *Clique decompositions of multipartite graphs and completion of Latin squares*, Journal of Combinatorial Theory, Series A 151 (2017). [doi:10.1016/j.jcta.2017.04.005](https://doi.org/10.1016/j.jcta.2017.04.005) · [free full text](https://www.sciencedirect.com/science/article/pii/S0097316517300432/pdf)
+
+</details>
+
+## Sharp bounds for typed triangle absorbers of doubled ears
+
+Palomar: [PALOMAR-2026-11-26-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000044&version=1) (version 1) · code: [jtraverso/typed-triangle-absorption @ ecd2d48](https://github.com/jtraverso/typed-triangle-absorption/tree/ecd2d488ba136aec24691eeb71c2b4d3f21c7a95) · [archived copy](https://github.com/PalomarArchive/jtraverso--typed-triangle-absorption--055c1b37404f/tree/palomar/PALOMAR-2026-11-26-000044-v1/ecd2d488ba136aec24691eeb71c2b4d3f21c7a95)
+
+**What is proved.** Sharp lower bounds and equality cases for mixed-triangle absorbers of doubled ears, with exact finite optima for two labelled paths and a subdivided claw.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Sharp bounds for typed triangle absorbers of doubled ears*, Preprint 1.0, sections 2 to 4 and Appendix A.
+
 ## Triangle decompositions III: physical typed absorption and prescribed statistics
 
 Palomar: [PALOMAR-2026-11-03-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000012&version=1) (version 1) · code: [jtraverso/physical-typed-absorption @ 9d36e80](https://github.com/jtraverso/physical-typed-absorption/tree/9d36e80d75d81d9eabbfacd370dc4394b54e3d52) · [archived copy](https://github.com/PalomarArchive/jtraverso--physical-typed-absorption--5ba06d9516d5/tree/palomar/PALOMAR-2026-11-03-000012-v1/9d36e80d75d81d9eabbfacd370dc4394b54e3d52)
