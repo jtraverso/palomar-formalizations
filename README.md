@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**123 entries:** 15 from my own research and 108 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**124 entries:** 14 from my own research and 110 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,7 +10,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 * [My own research](#my-own-research)
   * [Erdős Problem #81 series](#erdős-problem-81-series) (7)
-  * [Triangle decompositions series](#triangle-decompositions-series) (4)
+  * [Triangle decompositions series](#triangle-decompositions-series) (3)
   * [Colbourn–Dinitz–Rosa series](#colbourndinitzrosa-series) (2)
   * [Latinons series](#latinons-series) (2)
 * [Results by other authors](#results-by-other-authors)
@@ -26,7 +26,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (6)
+  * [Recently registered](#recently-registered) (8)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -55,7 +55,6 @@ The Nash–Williams triangle-decomposition problem. Paper I ([10.5281/zenodo.234
 | Publication | PDF | DOI | Palomar |
 |---|---|---|---|
 | Paper I — [Formalizing the Nash–Williams Theorem in Lean](details/own-research.md#the-nashwilliams-triangle-decomposition-theorem) | [PDF](https://github.com/jtraverso/nash-williams-triangle-decompositions-release/blob/main/preprints/PAPER_I/01_manuscript/PAPER_I_preprint_v1.0_en.pdf) · [PDF (Delcourt–Postle)](https://arxiv.org/pdf/2606.11178) | [10.5281/zenodo.23428173](https://doi.org/10.5281/zenodo.23428173)<br>[10.48550/arXiv.2606.11178](https://doi.org/10.48550/arXiv.2606.11178) | [PALOMAR-2026-10-21-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000009&version=1) |
-| Paper II — [Robust Absorption for Typed Triangles](details/own-research.md#robust-absorption-for-typed-triangles-triangle-decompositions-ii) | [PDF](https://github.com/jtraverso/nash-williams-triangle-decompositions-release/blob/main/preprints/PAPER_II/01_manuscript/PAPER_II_preprint_v1.0_en.pdf) | [10.5281/zenodo.23502224](https://doi.org/10.5281/zenodo.23502224) | [PALOMAR-2026-10-23-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000013&version=1) |
 | Paper III — [Physical Typed Absorption and Prescribed Statistics](details/own-research.md#triangle-decompositions-iii-physical-typed-absorption-and-prescribed-statistics) | [PDF](https://github.com/jtraverso/nash-williams-triangle-decompositions-release/blob/main/preprints/PAPER_III/01_manuscript/PAPER_III_preprint_v1.0_en.pdf) | [10.5281/zenodo.23867836](https://doi.org/10.5281/zenodo.23867836) | [PALOMAR-2026-11-03-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-03-000012&version=1) |
 | Research Note I — [Formalizing Delcourt–Postle’s Refined Absorption in Lean](details/own-research.md#formalizing-delcourtpostles-refined-absorption-in-lean) | [PDF](https://github.com/jtraverso/refined-absorption-lean/blob/main/preprints/RESEARCH_NOTE_v1.0.1/01_manuscript/RESEARCH_NOTE_preprint_v1.0.1_en.pdf) | [10.5281/zenodo.23715622](https://doi.org/10.5281/zenodo.23715622) | [PALOMAR-2026-10-29-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-29-000005&version=1) |
 
@@ -248,12 +247,14 @@ Grouped by subject. **Authors** are those of the main source.
 
 | Result | Authors | Paper | DOI | Palomar |
 |---|---|---|---|---|
+| [Robust absorption for typed triangles (Triangle decompositions II)](details/recently-registered.md#robust-absorption-for-typed-triangles-triangle-decompositions-ii) | Gianini | [PDF](https://doi.org/10.5281/zenodo.23502224) | [10.5281/zenodo.23502224](https://doi.org/10.5281/zenodo.23502224) | [PALOMAR-2026-10-23-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000013&version=1) |
 | [Overfull criteria for edge colouring (Plantholt; Chen–Cao; Cao–Chen–Jing–Shan), unified](details/recently-registered.md#overfull-criteria-for-edge-colouring-plantholt-chencao-caochenjingshan-unified) | Plantholt | [PDF](https://arxiv.org/pdf/2105.05333) | [10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013) | [PALOMAR-2026-11-08-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000004&version=1) |
 | [Nearly Quadratic Additive Gaps for Edge-Clique Partitions of Split Graphs](details/recently-registered.md#nearly-quadratic-additive-gaps-for-edge-clique-partitions-of-split-graphs) | Gianini | — | — | [PALOMAR-2026-11-22-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000012&version=1) |
 | [Robust expanders: spanning structures and Hamilton decompositions](details/recently-registered.md#robust-expanders-spanning-structures-and-hamilton-decompositions) | Lo, Patel | [PDF](https://arxiv.org/pdf/1507.04472) | — | [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) |
 | [Stability of the Clique Partition Gap in Split Graphs](details/recently-registered.md#stability-of-the-clique-partition-gap-in-split-graphs) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24452724) | [10.5281/zenodo.24452724](https://doi.org/10.5281/zenodo.24452724) | [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-23-000028&version=1) |
 | [Towards the Overfull Conjecture II in Lean](details/recently-registered.md#towards-the-overfull-conjecture-ii-in-lean) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270) | [10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) | [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000003&version=1) |
 | [Physical host recovery and gap preservation after random crossing-edge deletions](details/recently-registered.md#physical-host-recovery-and-gap-preservation-after-random-crossing-edge-deletions) |  | — | — | [PALOMAR-2026-11-26-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000005&version=1) |
+| [Sharp bounds for typed triangle absorbers of doubled ears](details/recently-registered.md#sharp-bounds-for-typed-triangle-absorbers-of-doubled-ears) | Gianini | — | — | [PALOMAR-2026-11-26-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000044&version=1) |
 
 ## Notes
 
