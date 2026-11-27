@@ -16,7 +16,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Latinons series](#latinons-series) (2)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
-  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (26)
+  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (27)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (9)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (7)
   * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (5)
@@ -27,7 +27,6 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (1)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -127,6 +126,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Thomassen: exponentially many 5-list-colourings of planar graphs](details/edge-colouring-and-list-colouring.md#thomassen-exponentially-many-5-list-colourings-of-planar-graphs) | Thomassen | [PDF](https://www.sciencedirect.com/science/article/pii/S0095895606001055/pdf) | [10.1016/j.jctb.2006.09.002](https://doi.org/10.1016/j.jctb.2006.09.002) | [PALOMAR-2026-11-07-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000009&version=1) |
 | [Overfull criteria for edge colouring (Plantholt; Chen–Cao; Cao–Chen–Jing–Shan), unified](details/edge-colouring-and-list-colouring.md#overfull-criteria-for-edge-colouring-plantholt-chencao-caochenjingshan-unified) | Plantholt | [PDF](https://arxiv.org/pdf/2105.05333) | [10.1002/jgt.20013](https://doi.org/10.1002/jgt.20013) | [PALOMAR-2026-11-08-000004](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000004&version=1) |
 | [Towards the Overfull Conjecture II in Lean](details/edge-colouring-and-list-colouring.md#towards-the-overfull-conjecture-ii-in-lean) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270) | [10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) | [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-24-000003&version=1) |
+| [Chen–Shan balanced reserves and disjoint matching packings](details/edge-colouring-and-list-colouring.md#chenshan-balanced-reserves-and-disjoint-matching-packings) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-27-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000009&version=1) |
 | [Walecki's decompositions of complete graphs into Hamiltonian cycles and paths](details/edge-colouring-and-list-colouring.md#waleckis-decompositions-of-complete-graphs-into-hamiltonian-cycles-and-paths) | Lucas | — | — | [PALOMAR-2026-11-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000007&version=1) |
 | [Fournier's theorem: graphs whose maximum-degree vertices induce a forest are of class one](details/edge-colouring-and-list-colouring.md#fourniers-theorem-graphs-whose-maximum-degree-vertices-induce-a-forest-are-of-class-one) | Fournier | — | — | [PALOMAR-2026-11-08-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000009&version=1) |
 | [Chetwynd–Hilton 1989: regular graphs of degree at least ½(√7 − 1)|V| are 1-factorizable](details/edge-colouring-and-list-colouring.md#chetwyndhilton-1989-regular-graphs-of-degree-at-least-½7--1v-are-1-factorizable) | Chetwynd, Hilton | [PDF](https://doi.org/10.1016/0012-365x(89)90082-4) | [10.1016/0012-365X(89)90082-4](https://doi.org/10.1016/0012-365X(89)90082-4) | [PALOMAR-2026-11-12-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000006&version=1) |
@@ -258,12 +258,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [The three squares theorem (Gauss–Legendre)](details/number-theory.md#the-three-squares-theorem-gausslegendre) | Gauss | — | — | [PALOMAR-2026-11-07-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000011&version=1) |
 | [Duke–Schulze-Pillot bounds and squarefree three squares in fixed caps (H1)](details/number-theory.md#dukeschulze-pillot-bounds-and-squarefree-three-squares-in-fixed-caps-h1) | Duke, Schulze-Pillot | — | [10.1007/BF01234411](https://doi.org/10.1007/BF01234411) | [PALOMAR-2026-11-07-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-07-000007&version=3) (v3) |
 | [Four squares in caps, and Jacobi's four-square theorem for odd N](details/number-theory.md#four-squares-in-caps-and-jacobis-four-square-theorem-for-odd-n) | Andrews, Ekhad, Zeilberger | [PDF](https://arxiv.org/pdf/math/9206203) | — | [PALOMAR-2026-11-08-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000002&version=1) |
-
-### Recently registered
-
-| Result | Authors | Paper | DOI | Palomar |
-|---|---|---|---|---|
-| [Chen–Shan balanced reserves and disjoint matching packings](details/recently-registered.md#chenshan-balanced-reserves-and-disjoint-matching-packings) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-27-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000009&version=1) |
 
 ## Notes
 

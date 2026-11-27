@@ -244,6 +244,17 @@ Palomar: [PALOMAR-2026-11-24-000003](https://palomar-registry.org/entry.html?id=
 * Yan Cao, Guantao Chen, *On the average degree of edge chromatic critical graphs II*, The asymptotic average-degree estimate used as Lemma 2.4 of Chen–McDonald–Shan. [doi:10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) · [free full text](https://doi.org/10.1016/j.jctb.2020.07.007)
 * Daniela Kühn, Deryk Osthus, *Hamilton decompositions of regular expanders: applications*, Theorem 1.2, existence of undirected Hamilton decompositions at even degree. [free full text](https://arxiv.org/pdf/1203.0659) (arXiv)
 
+## Chen–Shan balanced reserves and disjoint matching packings
+
+Palomar: [PALOMAR-2026-11-27-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000009&version=1) (version 1) · code: [jtraverso/overfull-criteria @ 21816ba](https://github.com/jtraverso/overfull-criteria/tree/21816ba1e1e6a5fd4ce14634c6245b1e15fa522b) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/palomar/PALOMAR-2026-11-27-000009-v1/21816ba1e1e6a5fd4ce14634c6245b1e15fa522b)
+
+**What is proved.** Lean formalization of the balanced reserve and matching results in Lemmas 4.11–4.14 of Chen and Shan’s An Asymptotically Sharp Form of the Overfull Conjecture. Signed edge weights realize prescribed margins in dense bipartite graphs. These weights yield sampling probabilities with balanced expected degrees in cyclic directed pairs. Short path deletions restore exact balance in a dense tripartite graph, and a matching theorem packs edge-disjoint perfect matchings across overlapping bipartite graphs.
+
+**Sources.**
+
+* Guantao Chen, Songling Shan, *An Asymptotically Sharp Form of the Overfull Conjecture*, Section 4.5. Lemmas 4.11–4.14. [free full text](https://arxiv.org/pdf/2611.32763) (arXiv)
+* Ben Barber, Daniela Kühn, Allan Lo, Deryk Osthus, Amelia Taylor, *Clique decompositions of multipartite graphs and completion of Latin squares*, Lemma 9.1 for r = 3. [free full text](https://arxiv.org/pdf/1603.01043) (arXiv)
+
 ## Walecki's decompositions of complete graphs into Hamiltonian cycles and paths
 
 Palomar: [PALOMAR-2026-11-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000007&version=1) (version 1) · code: [jtraverso/walecki-decompositions @ 5e8a6ea](https://github.com/jtraverso/walecki-decompositions/tree/5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e) · [archived copy](https://github.com/PalomarArchive/jtraverso--walecki-decompositions--15ec67c941b9/tree/palomar/PALOMAR-2026-11-08-000007-v1/5e8a6eab7b0c8dacc4eb41b5c480bb90ed449a0e)
