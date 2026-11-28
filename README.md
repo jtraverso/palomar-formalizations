@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**128 entries:** 19 from my own research and 109 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**129 entries:** 19 from my own research and 110 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -16,7 +16,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Latinons series](#latinons-series) (2)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
-  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (29)
+  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (9)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (7)
   * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (5)
@@ -139,6 +139,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [The total colouring conjecture for graphs of high maximum degree (Yap–Wang–Zhang)](details/edge-colouring-and-list-colouring.md#the-total-colouring-conjecture-for-graphs-of-high-maximum-degree-yapwangzhang) | Yap, Jian-Fang, Zhongfu | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E31DDE5B3AE409E62FCE5099D2E71AC2/S1446788700033176a.pdf/div-class-title-total-chromatic-number-of-graphs-of-high-degree-div.pdf) | [10.1017/S1446788700033176](https://doi.org/10.1017/S1446788700033176) | [PALOMAR-2026-11-26-000023](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000023&version=1) |
 | [Balanced recoloring and dense-core factorization](details/edge-colouring-and-list-colouring.md#balanced-recoloring-and-dense-core-factorization) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-28-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000006&version=1) |
 | [Auxiliary completion, triangle absorption, and matching retention](details/edge-colouring-and-list-colouring.md#auxiliary-completion-triangle-absorption-and-matching-retention) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-28-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000035&version=1) |
+| [The Goldberg–Seymour theorem on the chromatic index of multigraphs](details/edge-colouring-and-list-colouring.md#the-goldbergseymour-theorem-on-the-chromatic-index-of-multigraphs) | Chen, Jing, Zang | [PDF](https://arxiv.org/pdf/1901.10316) | [10.1007/s10878-025-01348-6](https://doi.org/10.1007/s10878-025-01348-6) | [PALOMAR-2026-11-28-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000051&version=1) |
 
 ### Planarity, minors and graph classes
 

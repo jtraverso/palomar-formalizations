@@ -421,4 +421,23 @@ Palomar: [PALOMAR-2026-11-28-000035](https://palomar-registry.org/entry.html?id=
 
 </details>
 
+## The Goldberg–Seymour theorem on the chromatic index of multigraphs
+
+Palomar: [PALOMAR-2026-11-28-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000051&version=1) (version 1) · code: [jtraverso/goldberg-seymour @ 76b97d2](https://github.com/jtraverso/goldberg-seymour/tree/76b97d2544ab1d30f00833e99270c19f964055df) · [archived copy](https://github.com/PalomarArchive/jtraverso--goldberg-seymour--004254441df5/tree/palomar/PALOMAR-2026-11-28-000051-v1/76b97d2544ab1d30f00833e99270c19f964055df)
+
+**What is proved.** A Lean 4 / Mathlib formalization of the Goldberg–Seymour conjecture, proved by Chen, Jing and Zang: every finite loopless multigraph G satisfies χ′(G) ≤ max(Δ(G) + 1, ⌈ρ(G)⌉), where ρ(G) = max 2|E(U)| / (|U| − 1) over vertex sets U of odd size |U| ≥ 3. The statement is given without real numbers: if k ≥ Δ(G) + 1 and 2|E(U)| ≤ k(|U| − 1) for every U of odd size at least 3, then G has a proper edge colouring with k colours. The lower bound χ′(G) ≥ max(Δ(G), ⌈ρ(G)⌉) is also proved (a proper k-colouring forces Δ(G) ≤ k and 2|E(U)| ≤ k(|U| − 1) for odd U). The proof follows G. Jing's proof (extended Tashkinov trees, Tashkinov series and good hierarchies). Multigraphs are edge families ends : ι → V × V (parallel edges allowed) on finite types; multigraphs, partial colourings and Kempe changes come by lake require from the Shannon entry PALOMAR-2026-10-29-000023. Neither result is in Mathlib.
+
+**Sources.**
+
+* Guantao Chen, Guangming Jing, Wenan Zang, *Proof of the Goldberg–Seymour conjecture on edge-colorings of multigraphs*, Journal of Combinatorial Optimization 50 (2025); arXiv:1901.10316. [doi:10.1007/s10878-025-01348-6](https://doi.org/10.1007/s10878-025-01348-6) · [free full text](https://arxiv.org/pdf/1901.10316) (arXiv)
+* Guangming Jing, *On edge coloring of multigraphs*, arXiv:2308.15588, version 7 (2026-09-13). [free full text](https://arxiv.org/pdf/2308.15588) (arXiv)
+* Diego Scheide, *Edge colourings of multigraphs*, PhD thesis, TU Ilmenau, 2009, §2.5 Theorem 2.17 and §2.6 Theorem 2.20.
+* Michael Stiebitz, Diego Scheide, Bjarne Toft, Lene M. Favrholdt, *Graph Edge Coloring: Vizing's Theorem and Goldberg's Conjecture*, Wiley, 2012, Chapter 5. [doi:10.1002/9781118205556](https://doi.org/10.1002/9781118205556)
+
+<details><summary>Background references</summary>
+
+* Guantao Chen, Yanli Hao, Xingxing Yu, Wenan Zang, *A short proof of the Goldberg–Seymour conjecture*, arXiv:2407.09403, version 1 (2024-07-12). [free full text](https://arxiv.org/pdf/2407.09403) (arXiv)
+
+</details>
+
 [← Back to the list](../README.md)
