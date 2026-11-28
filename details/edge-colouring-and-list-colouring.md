@@ -395,4 +395,30 @@ Palomar: [PALOMAR-2026-11-26-000023](https://palomar-registry.org/entry.html?id=
 * H. P. Yap, Wang Jian-Fang, Zhang Zhongfu, *Total chromatic number of graphs of high degree*, J. Austral. Math. Soc. (Series A) 47 (1989), 445–452: Lemma 2.2, Theorems 2.3 and 2.4. [doi:10.1017/S1446788700033176](https://doi.org/10.1017/S1446788700033176) · [free full text](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E31DDE5B3AE409E62FCE5099D2E71AC2/S1446788700033176a.pdf/div-class-title-total-chromatic-number-of-graphs-of-high-degree-div.pdf)
 * H. P. Yap, K. H. Chew, *Total chromatic number of graphs of high degree, II*, J. Austral. Math. Soc. (Series A) 53 (1992), 219–228: Lemma 2.4. [doi:10.1017/S1446788700035801](https://doi.org/10.1017/S1446788700035801) · [free full text](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/972D415D166E40D111F9CB3FC5D597B7/S1446788700035801a.pdf/div-class-title-total-chromatic-number-of-graphs-of-high-degree-ii-div.pdf)
 
+## Balanced recoloring and dense-core factorization
+
+Palomar: [PALOMAR-2026-11-28-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000006&version=1) (version 1) · code: [jtraverso/overfull-criteria @ 9d77ec8](https://github.com/jtraverso/overfull-criteria/tree/9d77ec8c4026c776e233f8037a29168cc953bca2) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/palomar/PALOMAR-2026-11-28-000006-v1/9d77ec8c4026c776e233f8037a29168cc953bca2)
+
+**What is proved.** Lean formalizations of graph decomposition and edge coloring results of Chen and Shan. They cover balanced and equitable recoloring of multigraphs, triangle decomposition of dense tripartite graphs, extension of sparse precolorings in regular bipartite multigraphs, and 1-factorization for regular multigraphs with a dense bipartite core.
+
+**Sources.**
+
+* Guantao Chen, Songling Shan, *An Asymptotically Sharp Form of the Overfull Conjecture*, Lemma 3.9, Theorem 4.2, and Theorems 4.15 and 4.16. [free full text](https://arxiv.org/pdf/2611.32763) (arXiv)
+
+## Auxiliary completion, triangle absorption, and matching retention
+
+Palomar: [PALOMAR-2026-11-28-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000035&version=1) (version 1) · code: [jtraverso/overfull-criteria @ b0f03c5](https://github.com/jtraverso/overfull-criteria/tree/b0f03c55ca9693284faaa57bb1e9294f0b3964df) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/palomar/PALOMAR-2026-11-28-000035-v1/b0f03c55ca9693284faaa57bb1e9294f0b3964df)
+
+**What is proved.** Lean formalizations of eight structural results of Chen and Shan on graph completion and decomposition. They cover robust realization of degree sequences, regular auxiliary completion, tripartite absorption and fractional and approximate triangle decomposition, bounded signed edge weights in dense bipartite graphs, and retention of prescribed edges in a perfect matching.
+
+**Sources.**
+
+* Guantao Chen, Songling Shan, *An Asymptotically Sharp Form of the Overfull Conjecture*, Lemmas 3.23 and 3.24 and the simple-graph specialization, and Lemmas 4.6, 4.7, 4.8, 4.10, and 5.22. [free full text](https://arxiv.org/pdf/2611.32763) (arXiv)
+
+<details><summary>Background references</summary>
+
+* Stefan Ehard, Stefan Glock, Felix Joos, *Pseudorandom hypergraph matchings*, Theorem 1.2, applied in the proof of Chen and Shan's Lemma 4.10. [free full text](https://arxiv.org/pdf/1907.09946) (arXiv)
+
+</details>
+
 [← Back to the list](../README.md)

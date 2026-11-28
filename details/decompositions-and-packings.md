@@ -114,4 +114,15 @@ Palomar: [PALOMAR-2026-11-06-000003](https://palomar-registry.org/entry.html?id=
 
 </details>
 
+## Triangle decompositions of two-dimensional simplicial complexes
+
+Palomar: [PALOMAR-2026-11-28-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000014&version=1) (version 1) · code: [jtraverso/dlp-triangle-decompositions-lean @ d2b99c9](https://github.com/jtraverso/dlp-triangle-decompositions-lean/tree/d2b99c99b14efe1afbd3e66a97dab4600ccd262f) · [archived copy](https://github.com/PalomarArchive/jtraverso--dlp-triangle-decompositions-lean--35ce12a5d15d/tree/palomar/PALOMAR-2026-11-28-000014-v1/d2b99c99b14efe1afbd3e66a97dab4600ccd262f)
+
+**What is proved.** A Lean formalization of the fractional region, the fractional and integral Steiner triple system consequences, and the extremal constructions of Delcourt, Lesgourgues and Postle.
+
+**Sources.**
+
+* Michelle Delcourt, Thomas Lesgourgues, Luke Postle, *Triangle decompositions of two-dimensional simplicial complexes*, arXiv:2611.28360v1, Theorem 1.4, Corollaries 1.5 and 1.6, Propositions 1.7, 4.1 and 4.2. [doi:10.48550/arXiv.2611.28360](https://doi.org/10.48550/arXiv.2611.28360) · [free full text](https://arxiv.org/pdf/2611.28360) (arXiv)
+* Hyunwoo Lee, *Towards a high-dimensional Dirac's theorem*, arXiv:2310.15909v2, homogeneous case of the cover-down and absorption argument. [doi:10.48550/arXiv.2310.15909](https://doi.org/10.48550/arXiv.2310.15909) · [free full text](https://arxiv.org/pdf/2310.15909) (arXiv)
+
 [← Back to the list](../README.md)

@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**125 entries:** 19 from my own research and 106 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**128 entries:** 19 from my own research and 109 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -16,14 +16,14 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Latinons series](#latinons-series) (2)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
-  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (27)
+  * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (29)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (9)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (7)
   * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (5)
   * [Matchings, factors and polyhedral combinatorics](#matchings-factors-and-polyhedral-combinatorics) (9)
   * [Extremal graph theory and Ramsey theory](#extremal-graph-theory-and-ramsey-theory) (5)
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (7)
-  * [Decompositions and packings](#decompositions-and-packings) (8)
+  * [Decompositions and packings](#decompositions-and-packings) (9)
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
@@ -137,6 +137,8 @@ Grouped by subject. **Authors** are those of the main source.
 | [Plantholt–Shan: the overfull conjecture for graphs of minimum degree at least (1 + ε) n](details/edge-colouring-and-list-colouring.md#plantholtshan-the-overfull-conjecture-for-graphs-of-minimum-degree-at-least-1--ε-n) | Plantholt, Shan | [PDF](https://arxiv.org/pdf/2105.05286) | [10.1137/0110037](https://doi.org/10.1137/0110037) | [PALOMAR-2026-11-12-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000016&version=2) (v2) |
 | [Elementary graphs are chromatic-choosable](details/edge-colouring-and-list-colouring.md#elementary-graphs-are-chromatic-choosable) | N, Vasudevan, Somasundaram | [PDF](https://arxiv.org/pdf/2610.16258) | [10.1006/jctb.1998.1872](https://doi.org/10.1006/jctb.1998.1872) | [PALOMAR-2026-11-14-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000002&version=1) |
 | [The total colouring conjecture for graphs of high maximum degree (Yap–Wang–Zhang)](details/edge-colouring-and-list-colouring.md#the-total-colouring-conjecture-for-graphs-of-high-maximum-degree-yapwangzhang) | Yap, Jian-Fang, Zhongfu | [PDF](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/E31DDE5B3AE409E62FCE5099D2E71AC2/S1446788700033176a.pdf/div-class-title-total-chromatic-number-of-graphs-of-high-degree-div.pdf) | [10.1017/S1446788700033176](https://doi.org/10.1017/S1446788700033176) | [PALOMAR-2026-11-26-000023](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000023&version=1) |
+| [Balanced recoloring and dense-core factorization](details/edge-colouring-and-list-colouring.md#balanced-recoloring-and-dense-core-factorization) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-28-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000006&version=1) |
+| [Auxiliary completion, triangle absorption, and matching retention](details/edge-colouring-and-list-colouring.md#auxiliary-completion-triangle-absorption-and-matching-retention) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-28-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000035&version=1) |
 
 ### Planarity, minors and graph classes
 
@@ -222,6 +224,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Triangle decompositions of dense tripartite graphs and completion of partial Latin squares](details/decompositions-and-packings.md#triangle-decompositions-of-dense-tripartite-graphs-and-completion-of-partial-latin-squares) | Barber et al. | [PDF](https://arxiv.org/pdf/1603.01043) | [10.1016/j.jcta.2017.04.005](https://doi.org/10.1016/j.jcta.2017.04.005) | [PALOMAR-2026-11-01-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-01-000005&version=3) (v3) |
 | [Triangle decompositions of typical graphs of fixed density (Keevash, Counting designs, Theorem 2.1, weaker form)](details/decompositions-and-packings.md#triangle-decompositions-of-typical-graphs-of-fixed-density-keevash-counting-designs-theorem-21-weaker-form) | Keevash | [PDF](https://arxiv.org/pdf/1504.02909) | [10.4171/JEMS/779](https://doi.org/10.4171/JEMS/779) | [PALOMAR-2026-11-06-000011](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000011&version=1) |
 | [Baranyai's theorem](details/decompositions-and-packings.md#baranyais-theorem) | Baranyai | — | — | [PALOMAR-2026-11-06-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000003&version=1) |
+| [Triangle decompositions of two-dimensional simplicial complexes](details/decompositions-and-packings.md#triangle-decompositions-of-two-dimensional-simplicial-complexes) | Delcourt, Lesgourgues, Postle | [PDF](https://arxiv.org/pdf/2611.28360) | [10.48550/arXiv.2611.28360](https://doi.org/10.48550/arXiv.2611.28360) | [PALOMAR-2026-11-28-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000014&version=1) |
 
 ### Designs, set systems and discrepancy
 
