@@ -301,4 +301,15 @@ Palomar: [PALOMAR-2026-11-18-000001](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *Entropy and large deviations for Latin squares*, https://github.com/jtraverso/latinon-entropy-ldp/releases/tag/latinon-v1.0.
 * Frederik Garbe, Robert Hancock, Jan Hladký, Maryam Sharifzadeh, *Limits of Latin squares*. [free full text](https://arxiv.org/pdf/2010.07854) (arXiv)
 
+## Integral triangle decompositions and maximum-entropy enumeration in dense simplicial complexes
+
+Palomar: [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) (version 1) · code: [jtraverso/dense-triangle-decompositions @ 36942fd](https://github.com/jtraverso/dense-triangle-decompositions/tree/36942fd1f3366864f66ad5a627b218ca8dfd3139) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-11-28-000103-v1/36942fd1f3366864f66ad5a627b218ca8dfd3139)
+
+**What is proved.** Joint formalization of Theorem 1.1 of Paper A and the main uniform counting theorem of Paper B. The Challenge states both results for a graph with a prescribed family of faces.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
+* Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
+
 [← Back to the list](../README.md)

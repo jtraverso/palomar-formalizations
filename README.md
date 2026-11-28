@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**129 entries:** 19 from my own research and 110 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**130 entries:** 20 from my own research and 110 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -14,6 +14,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Colbourn–Dinitz–Rosa series](#colbourndinitzrosa-series) (2)
   * [Clique partition gaps in split graphs series](#clique-partition-gaps-in-split-graphs-series) (3)
   * [Latinons series](#latinons-series) (2)
+  * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (1)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
@@ -88,6 +89,15 @@ Latin squares through their limit objects (Latinons). Paper I proves a large dev
 |---|---|---|---|
 | Paper I — [Entropy and Large Deviations for Latin Squares](details/own-research.md#entropy-and-large-deviations-for-latin-squares) | [PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/LATINON/01_manuscript/latinon_en.pdf) |  | [PALOMAR-2026-11-17-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-17-000016&version=1) |
 | Research Note I — [The Kernel and Measure Representations of Latinons Agree](details/own-research.md#the-kernel-and-measure-representations-of-latinons-agree) | [PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/GHHSBRIDGE/01_manuscript/ghhsbridge_en.pdf) |  | [PALOMAR-2026-11-18-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000001&version=1) |
+
+### Dense triangle decompositions series
+
+Triangle decompositions of dense graphs with a prescribed family of permitted triangles. Paper A gives the lattice criterion for such a decomposition and identifies the single possible additional parity obstruction; Paper B counts the decompositions of a compatible host through the maximum entropy of its permitted fractional decompositions. Both papers share one Lean formalization. Publication home [jtraverso/dense-triangle-decompositions](https://github.com/jtraverso/dense-triangle-decompositions).
+
+| Publication | PDF | DOI | Palomar |
+|---|---|---|---|
+| Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
+| Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
 
 ## Results by other authors
 
