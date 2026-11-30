@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**135 entries:** 20 from my own research and 115 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**136 entries:** 20 from my own research and 116 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (5)
+  * [Recently registered](#recently-registered) (6)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -283,6 +283,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=1) |
 | [The crossing lemma for good drawings (Ajtai–Chvátal–Newborn–Szemerédi, Leighton)](details/recently-registered.md#the-crossing-lemma-for-good-drawings-ajtaichvátalnewbornszemerédi-leighton) | Ajtai et al. | — | [10.1016/S0304-0208(08)73484-4](https://doi.org/10.1016/S0304-0208(08)73484-4) | [PALOMAR-2026-11-30-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000006&version=1) |
 | [The Frankl–Wilson theorems: modular restricted intersections and the chromatic number of ℝⁿ](details/recently-registered.md#the-franklwilson-theorems-modular-restricted-intersections-and-the-chromatic-number-of-ℝⁿ) | Frankl, Wilson | — | [10.1007/BF02579457](https://doi.org/10.1007/BF02579457) | [PALOMAR-2026-11-30-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000019&version=1) |
+| [Hamilton decompositions of dense regular graphs (Kühn–Osthus)](details/recently-registered.md#hamilton-decompositions-of-dense-regular-graphs-kühnosthus) | Kühn, Osthus | [PDF](https://doi.org/10.1016/j.jctb.2013.10.006) | [10.1016/j.jctb.2013.10.006](https://doi.org/10.1016/j.jctb.2013.10.006) | [PALOMAR-2026-11-30-000040](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000040&version=1) |
 
 ## Notes
 
