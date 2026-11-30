@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**133 entries:** 20 from my own research and 113 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**134 entries:** 20 from my own research and 114 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (3)
+  * [Recently registered](#recently-registered) (4)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -281,6 +281,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Keevash, The existence of designs II: a counterexample to the symmetric octahedral decomposition lemma (Lemma 5.4, oct:lattice)](details/recently-registered.md#keevash-the-existence-of-designs-ii-a-counterexample-to-the-symmetric-octahedral-decomposition-lemma-lemma-54-octlattice) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-29-000097](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000097&version=1) |
 | [The Hilton–Hind theorem: the total colouring conjecture for graphs with Δ ≥ (3/4)|V|](details/recently-registered.md#the-hiltonhind-theorem-the-total-colouring-conjecture-for-graphs-with-δ--34v) | Hilton, Hind | [PDF](https://doi.org/10.1016/0012-365x(93)90329-r) | [10.1016/0012-365X(93)90329-R](https://doi.org/10.1016/0012-365X(93)90329-R) | [PALOMAR-2026-11-29-000113](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000113&version=1) |
 | [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=1) |
+| [The crossing lemma for good drawings (Ajtai–Chvátal–Newborn–Szemerédi, Leighton)](details/recently-registered.md#the-crossing-lemma-for-good-drawings-ajtaichvátalnewbornszemerédi-leighton) | Ajtai et al. | — | [10.1016/S0304-0208(08)73484-4](https://doi.org/10.1016/S0304-0208(08)73484-4) | [PALOMAR-2026-11-30-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000006&version=1) |
 
 ## Notes
 
