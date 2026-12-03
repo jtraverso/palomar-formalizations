@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**142 entries:** 20 from my own research and 122 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**143 entries:** 20 from my own research and 123 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (12)
+  * [Recently registered](#recently-registered) (13)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -290,6 +290,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Kostochka–Yancey: Ore's conjecture is almost true (edges of k-critical graphs, all k ≥ 4)](details/recently-registered.md#kostochkayancey-ores-conjecture-is-almost-true-edges-of-k-critical-graphs-all-k--4) | Kostochka, Yancey | [PDF](https://arxiv.org/pdf/1209.1050) | — | [PALOMAR-2026-12-03-000046](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000046&version=1) |
 | [Ivančo's theorem on light edges of graphs on orientable surfaces](details/recently-registered.md#ivančos-theorem-on-light-edges-of-graphs-on-orientable-surfaces) | Ivančo | — | — | [PALOMAR-2026-12-03-000047](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000047&version=1) |
 | [Exact spanning path and cycle partitions in dense vertex-transitive graphs](details/recently-registered.md#exact-spanning-path-and-cycle-partitions-in-dense-vertex-transitive-graphs) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24787861) | [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861) | [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) |
+| [The asymptotically sharp quarter threshold for the Overfull Conjecture](details/recently-registered.md#the-asymptotically-sharp-quarter-threshold-for-the-overfull-conjecture) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-12-03-000115](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000115&version=1) |
 
 ## Notes
 
