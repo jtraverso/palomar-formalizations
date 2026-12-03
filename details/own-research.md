@@ -1,5 +1,15 @@
 # My own research: details
 
+## Exact spanning path and cycle partitions in dense vertex-transitive graphs
+
+Palomar: [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) (version 1) · code: [jtraverso/exact-spanning-partitions @ 8fc12cf](https://github.com/jtraverso/exact-spanning-partitions/tree/8fc12cf68eef164fbc8e6c527d8c42c9d50b51e5) · [archived copy](https://github.com/PalomarArchive/jtraverso--exact-spanning-partitions--0b4ee567bd11/tree/palomar/PALOMAR-2026-12-03-000114-v1/8fc12cf68eef164fbc8e6c527d8c42c9d50b51e5)
+
+**What is proved.** In a connected vertex-transitive graph of degree at least $\alpha n$, a single host partition chosen before faults and requests supports spanning path and cycle partitions of prescribed orders, with prescribed path endpoints. The minimum component order is $O(\alpha^{-6})$, and the fault budget is $c\alpha^3 n$ for an absolute constant $c>0$. In bipartite hosts, the requests obey parity and balance conditions. The fifteen registered Lean statements also cover rooted spanning subdivisions, marked cycles with exact gaps, the Hamiltonicity consequence and obstructions from odd-cycle blowups and vertex faults.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Exact spanning path and cycle partitions in dense vertex-transitive graphs*, Preprint 1.0. [alphaXiv](https://www.alphaxiv.org/abs/2612.spanning-path-cycle-partitions) · [doi:10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861).
+
 [← Back to the list](../README.md)
 
 ## Affine profile reduction for fractional triangle packings in split graphs
