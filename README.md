@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**142 entries:** 21 from my own research and 121 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**142 entries:** 20 from my own research and 122 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -15,7 +15,6 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Clique partition gaps in split graphs series](#clique-partition-gaps-in-split-graphs-series) (3)
   * [Latinons series](#latinons-series) (2)
   * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (1)
-  * [Spanning partitions in dense vertex-transitive graphs](#spanning-partitions-in-dense-vertex-transitive-graphs) (1)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
@@ -29,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (11)
+  * [Recently registered](#recently-registered) (12)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -100,14 +99,6 @@ Triangle decompositions of dense graphs with a prescribed family of permitted tr
 |---|---|---|---|
 | Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
 | Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
-
-### Spanning partitions in dense vertex-transitive graphs
-
-A partition of the host chosen before any deletions supports paths and cycles of prescribed orders, with prescribed path endpoints. Publication home [jtraverso/exact-spanning-partitions](https://github.com/jtraverso/exact-spanning-partitions).
-
-| Publication | PDF | DOI | Palomar |
-|---|---|---|---|
-| [Exact spanning path and cycle partitions in dense vertex-transitive graphs](details/own-research.md#exact-spanning-path-and-cycle-partitions-in-dense-vertex-transitive-graphs) | [PDF](https://github.com/jtraverso/exact-spanning-partitions/blob/v1.0/preprints/DENSEVT/01_manuscript/dense-vt-spanning-partitions-en.pdf) | [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861) | [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) |
 
 ## Results by other authors
 
@@ -298,6 +289,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Hamilton cycles in dense vertex-transitive graphs (Christofides–Hladký–Máthé 2014)](details/recently-registered.md#hamilton-cycles-in-dense-vertex-transitive-graphs-christofideshladkýmáthé-2014) | Christofides, Hladký, Máthé | [PDF](https://arxiv.org/pdf/1008.2193) | [10.1016/j.jctb.2014.05.001](https://doi.org/10.1016/j.jctb.2014.05.001) | [PALOMAR-2026-12-03-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000045&version=1) |
 | [Kostochka–Yancey: Ore's conjecture is almost true (edges of k-critical graphs, all k ≥ 4)](details/recently-registered.md#kostochkayancey-ores-conjecture-is-almost-true-edges-of-k-critical-graphs-all-k--4) | Kostochka, Yancey | [PDF](https://arxiv.org/pdf/1209.1050) | — | [PALOMAR-2026-12-03-000046](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000046&version=1) |
 | [Ivančo's theorem on light edges of graphs on orientable surfaces](details/recently-registered.md#ivančos-theorem-on-light-edges-of-graphs-on-orientable-surfaces) | Ivančo | — | — | [PALOMAR-2026-12-03-000047](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000047&version=1) |
+| [Exact spanning path and cycle partitions in dense vertex-transitive graphs](details/recently-registered.md#exact-spanning-path-and-cycle-partitions-in-dense-vertex-transitive-graphs) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24787861) | [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861) | [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) |
 
 ## Notes
 
