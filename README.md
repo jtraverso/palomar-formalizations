@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**140 entries:** 20 from my own research and 120 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**141 entries:** 20 from my own research and 121 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (10)
+  * [Recently registered](#recently-registered) (11)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -288,6 +288,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [The Johansson–Molloy theorem: list colouring triangle-free graphs with (1 + ε) Δ / ln Δ colours](details/recently-registered.md#the-johanssonmolloy-theorem-list-colouring-triangle-free-graphs-with-1--ε-δ--ln-δ-colours) | Molloy | [PDF](https://arxiv.org/pdf/1701.09133) | — | [PALOMAR-2026-12-03-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000027&version=1) |
 | [Hamilton cycles in dense vertex-transitive graphs (Christofides–Hladký–Máthé 2014)](details/recently-registered.md#hamilton-cycles-in-dense-vertex-transitive-graphs-christofideshladkýmáthé-2014) | Christofides, Hladký, Máthé | [PDF](https://arxiv.org/pdf/1008.2193) | [10.1016/j.jctb.2014.05.001](https://doi.org/10.1016/j.jctb.2014.05.001) | [PALOMAR-2026-12-03-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000045&version=1) |
 | [Kostochka–Yancey: Ore's conjecture is almost true (edges of k-critical graphs, all k ≥ 4)](details/recently-registered.md#kostochkayancey-ores-conjecture-is-almost-true-edges-of-k-critical-graphs-all-k--4) | Kostochka, Yancey | [PDF](https://arxiv.org/pdf/1209.1050) | — | [PALOMAR-2026-12-03-000046](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000046&version=1) |
+| [Ivančo's theorem on light edges of graphs on orientable surfaces](details/recently-registered.md#ivančos-theorem-on-light-edges-of-graphs-on-orientable-surfaces) | Ivančo | — | — | [PALOMAR-2026-12-03-000047](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000047&version=1) |
 
 ## Notes
 
