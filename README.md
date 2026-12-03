@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**138 entries:** 20 from my own research and 118 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**139 entries:** 20 from my own research and 119 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (8)
+  * [Recently registered](#recently-registered) (9)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -286,6 +286,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Hamilton decompositions of dense regular graphs (Kühn–Osthus)](details/recently-registered.md#hamilton-decompositions-of-dense-regular-graphs-kühnosthus) | Kühn, Osthus | [PDF](https://doi.org/10.1016/j.jctb.2013.10.006) | [10.1016/j.jctb.2013.10.006](https://doi.org/10.1016/j.jctb.2013.10.006) | [PALOMAR-2026-11-30-000040](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000040&version=1) |
 | [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=2) (v2) |
 | [The Johansson–Molloy theorem: list colouring triangle-free graphs with (1 + ε) Δ / ln Δ colours](details/recently-registered.md#the-johanssonmolloy-theorem-list-colouring-triangle-free-graphs-with-1--ε-δ--ln-δ-colours) | Molloy | [PDF](https://arxiv.org/pdf/1701.09133) | — | [PALOMAR-2026-12-03-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000027&version=1) |
+| [Hamilton cycles in dense vertex-transitive graphs (Christofides–Hladký–Máthé 2014)](details/recently-registered.md#hamilton-cycles-in-dense-vertex-transitive-graphs-christofideshladkýmáthé-2014) | Christofides, Hladký, Máthé | [PDF](https://arxiv.org/pdf/1008.2193) | [10.1016/j.jctb.2014.05.001](https://doi.org/10.1016/j.jctb.2014.05.001) | [PALOMAR-2026-12-03-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000045&version=1) |
 
 ## Notes
 
