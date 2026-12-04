@@ -323,6 +323,16 @@ Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 * Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 
+## Exact spanning path and cycle partitions in dense vertex-transitive graphs
+
+Palomar: [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) (version 1) · code: [jtraverso/exact-spanning-partitions @ 8fc12cf](https://github.com/jtraverso/exact-spanning-partitions/tree/8fc12cf68eef164fbc8e6c527d8c42c9d50b51e5) · [archived copy](https://github.com/PalomarArchive/jtraverso--exact-spanning-partitions--0b4ee567bd11/tree/palomar/PALOMAR-2026-12-03-000114-v1/8fc12cf68eef164fbc8e6c527d8c42c9d50b51e5)
+
+**What is proved.** In a connected vertex-transitive graph of degree at least αn, a block partition chosen before the faults and requests supports a spanning partition into paths and cycles of prescribed orders with prescribed path endpoints. Orders of at least the ceiling of Cα⁻⁶ suffice under a combined fault budget of cα³n, for absolute positive constants and 0 < α ≤ 1/2. In bipartite hosts the requests obey parity and balance conditions. The same partition supports rooted spanning subdivisions. Further declarations cover marked cycles, Hamiltonicity and obstructions.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Exact spanning path and cycle partitions in dense vertex-transitive graphs*, Theorems 2.1 and 2.2, Proposition 2.3, Corollaries 2.4–2.8 and Observation 8.1. [doi:10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861) · [free full text](https://doi.org/10.5281/zenodo.24787861) (Zenodo)
+
 ## Tuza's conjecture for split graphs with a sufficiently large clique part
 
 Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)
