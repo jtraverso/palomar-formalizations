@@ -6,6 +6,12 @@ Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Ma
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
+## arXiv endorsement
+
+> **A request.** I would like to post my own preprints on arXiv (math.CO). If you are an arXiv author eligible to endorse in math.CO and you find this library or my preprints of value, I would be very grateful if you could endorse me at <https://arxiv.org/auth/endorse?x=N8V4R6> (endorsement code `N8V4R6`). An endorsement only confirms that the work is appropriate for the subject area; it is not a review of the results. Thank you!
+
+This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (23 entries) comes from my own research, listed first below.
+
 ## Contents
 
 * [My own research](#my-own-research)
@@ -33,7 +39,6 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Recently registered](#recently-registered) (14)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
-* [arXiv endorsement](#arxiv-endorsement)
 
 ## My own research
 
@@ -319,28 +324,3 @@ Grouped by subject. **Authors** are those of the main source.
   `Quot.sound`.
 * The formalizations were written with AI assistance (Claude Code and Harmonic's Aristotle) under
   the author's direction; each entry's `formalization.yaml` describes the process.
-
-## arXiv endorsement
-
-This list started with the formalizations behind my preprint series on Erdős Problem #81
-([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)).
-It has since grown into a broader library of more than a hundred machine-checked results: most of
-the entries are formalizations of classical and recent theorems of other authors in graph theory
-and combinatorics (colouring, matchings and factors, connectivity and flows, decompositions and
-designs, extremal and probabilistic methods, and some number theory), and a smaller part comes from
-my own research (the Erdős #81, triangle decompositions and Colbourn–Dinitz–Rosa series above).
-
-I would like to post my own preprints on arXiv (math.CO). If you are an arXiv author eligible to
-endorse in math.CO and found this work valuable, you can endorse me at
-https://arxiv.org/auth/endorse?x=N8V4R6 (code `N8V4R6`). An endorsement only confirms that the work
-is appropriate for the subject area; it is not a review of the results. Thank you.
-
-*En español:* esta lista comenzó con las formalizaciones de mi serie de preprints sobre el problema
-#81 de Erdős; hoy es una biblioteca más amplia de más de cien resultados verificados por máquina: la
-mayoría son formalizaciones de teoremas clásicos y recientes de otros autores en teoría de grafos y
-combinatoria, y una parte menor proviene de mi propia investigación (las series sobre Erdős #81,
-descomposiciones en triángulos y Colbourn–Dinitz–Rosa). Quiero publicar mis propios preprints en
-arXiv (math.CO): si eres autor de arXiv habilitado para dar endorsement en math.CO y este trabajo te
-pareció valioso, puedes dármelo en https://arxiv.org/auth/endorse?x=N8V4R6 (código `N8V4R6`). El
-endorsement solo confirma que el trabajo es adecuado para el área; no es una revisión de los
-resultados. ¡Gracias!
