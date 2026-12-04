@@ -312,6 +312,17 @@ Palomar: [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 * Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 
+## The exact Steiner triple system codegree threshold and stability of the Lee obstruction
+
+Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=1) (version 1) · code: [jtraverso/dense-triangle-decompositions @ 5cb3e01](https://github.com/jtraverso/dense-triangle-decompositions/tree/5cb3e01f37f4cfb80c63ece2fc6a9126fca31227) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-12-04-000080-v1/5cb3e01f37f4cfb80c63ece2fc6a9126fca31227)
+
+**What is proved.** Joint formalization of Theorem 1.1 of Paper A and the main uniform counting theorem of Paper B. The Challenge states both results for a graph with a prescribed family of faces.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
+* Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
+
 ## Tuza's conjecture for split graphs with a sufficiently large clique part
 
 Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)

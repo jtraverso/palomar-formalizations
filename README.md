@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**148 entries:** 21 from my own research and 127 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**149 entries:** 22 from my own research and 127 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -14,7 +14,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Colbourn–Dinitz–Rosa series](#colbourndinitzrosa-series) (2)
   * [Clique partition gaps in split graphs series](#clique-partition-gaps-in-split-graphs-series) (3)
   * [Latinons series](#latinons-series) (2)
-  * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (1)
+  * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (2)
   * [Tuza's conjecture series](#tuzas-conjecture-series) (1)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
@@ -94,12 +94,13 @@ Latin squares through their limit objects (Latinons). Paper I proves a large dev
 
 ### Dense triangle decompositions series
 
-Triangle decompositions of dense graphs with a prescribed family of permitted triangles. Paper A gives the lattice criterion for such a decomposition and identifies the single possible additional parity obstruction; Paper B counts the decompositions of a compatible host through the maximum entropy of its permitted fractional decompositions. Both papers share one Lean formalization. Publication home [jtraverso/dense-triangle-decompositions](https://github.com/jtraverso/dense-triangle-decompositions).
+Triangle decompositions of dense graphs with a prescribed family of permitted triangles. Paper A gives the lattice criterion for such a decomposition and identifies the single possible additional parity obstruction; Paper B counts the decompositions of a compatible host through the maximum entropy of its permitted fractional decompositions; both share one Lean formalization. Paper C determines the exact codegree threshold for Steiner triple systems and proves stability of the Lee obstruction. Publication home [jtraverso/dense-triangle-decompositions](https://github.com/jtraverso/dense-triangle-decompositions).
 
 | Publication | PDF | DOI | Palomar |
 |---|---|---|---|
 | Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
 | Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
+| Paper C — [The Exact Steiner Triple System Codegree Threshold and Stability of the Lee Obstruction](details/own-research.md#the-exact-steiner-triple-system-codegree-threshold-and-stability-of-the-lee-obstruction) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/RIGIDITY/01_manuscript/rigidity_en.pdf) | [10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612) | [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=1) |
 
 ### Tuza's conjecture series
 
