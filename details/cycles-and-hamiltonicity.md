@@ -4,7 +4,7 @@
 
 ## Robust expanders: spanning structures and Hamilton decompositions
 
-Palomar: [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=1) (version 1) · code: [jtraverso/overfull-criteria @ ce7f10c](https://github.com/jtraverso/overfull-criteria/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/ce7f10c99acd753956f214fa93f1b9f48ecba654)
+Palomar: [PALOMAR-2026-11-22-000032](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-22-000032&version=2) (version 2) · code: [jtraverso/overfull-criteria @ 6a0889e](https://github.com/jtraverso/overfull-criteria/tree/6a0889ebb68dbdc519b629453f0cf203b83d65be) · [archived copy](https://github.com/PalomarArchive/jtraverso--overfull-criteria--2e39e1179caf/tree/6a0889ebb68dbdc519b629453f0cf203b83d65be)
 
 **What is proved.** Seven Lean results on robust expansion. Fixed-cardinality sampling preserves robust out-expansion with an explicit expansion parameter and failure bound. Sufficiently large robust outexpanders of linear minimum semidegree have a Hamilton cycle. Robust graphs of linear minimum degree admit spanning vertex-disjoint paths between prescribed pairs. Almost regular robust graphs admit edge-disjoint realizations of small layouts with a robust remainder. The final three results prove approximate and exact Hamilton decompositions for regular digraphs and exact Hamilton decompositions for even-regular graphs.
 

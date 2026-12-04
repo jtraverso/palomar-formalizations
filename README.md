@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**144 entries:** 20 from my own research and 124 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**146 entries:** 20 from my own research and 126 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -28,7 +28,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (14)
+  * [Recently registered](#recently-registered) (15)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -292,6 +292,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Exact spanning path and cycle partitions in dense vertex-transitive graphs](details/recently-registered.md#exact-spanning-path-and-cycle-partitions-in-dense-vertex-transitive-graphs) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24787861) | [10.5281/zenodo.24787861](https://doi.org/10.5281/zenodo.24787861) | [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000114&version=1) |
 | [The asymptotically sharp quarter threshold for the Overfull Conjecture](details/recently-registered.md#the-asymptotically-sharp-quarter-threshold-for-the-overfull-conjecture) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-12-03-000115](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000115&version=1) |
 | [Clique decompositions of multipartite graphs and completion of mutually orthogonal Latin squares](details/recently-registered.md#clique-decompositions-of-multipartite-graphs-and-completion-of-mutually-orthogonal-latin-squares) | Barber et al. | [PDF](https://arxiv.org/pdf/1603.01043) | [10.1016/j.jcta.2017.04.005](https://doi.org/10.1016/j.jcta.2017.04.005) | [PALOMAR-2026-12-04-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000008&version=1) |
+| [Norin–Sun triangle-independent sets and cuts](details/recently-registered.md#norinsun-triangle-independent-sets-and-cuts) |  | — | — | [PALOMAR-2026-12-04-000042](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000042&version=1) |
 
 ## Notes
 
