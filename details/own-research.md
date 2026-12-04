@@ -312,4 +312,8 @@ Palomar: [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 * Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
 
+## Tuza's conjecture for split graphs with a sufficiently large clique part
+
+Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)
+
 [← Back to the list](../README.md)

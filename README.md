@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**147 entries:** 20 from my own research and 127 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**148 entries:** 21 from my own research and 127 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -15,6 +15,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Clique partition gaps in split graphs series](#clique-partition-gaps-in-split-graphs-series) (3)
   * [Latinons series](#latinons-series) (2)
   * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (1)
+  * [Tuza's conjecture series](#tuzas-conjecture-series) (1)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
@@ -28,7 +29,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
-  * [Recently registered](#recently-registered) (16)
+  * [Recently registered](#recently-registered) (15)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 * [arXiv endorsement](#arxiv-endorsement)
@@ -99,6 +100,14 @@ Triangle decompositions of dense graphs with a prescribed family of permitted tr
 |---|---|---|---|
 | Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
 | Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
+
+### Tuza's conjecture series
+
+Tuza's conjecture (every graph has a triangle edge cover of size at most twice its triangle packing number) for split graphs whose clique part is sufficiently large. Research draft and Lean formalization in [jtraverso/tuza-norin-sun-palomar](https://github.com/jtraverso/tuza-norin-sun-palomar).
+
+| Publication | PDF | DOI | Palomar |
+|---|---|---|---|
+| Research draft — [Tuza's conjecture for split graphs with a sufficiently large clique part](details/own-research.md#tuzas-conjecture-for-split-graphs-with-a-sufficiently-large-clique-part) | [Draft](https://github.com/jtraverso/tuza-norin-sun-palomar/blob/main/manuscript/tuza-split-draft.md) |  | [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) |
 
 ## Results by other authors
 
@@ -293,7 +302,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [The asymptotically sharp quarter threshold for the Overfull Conjecture](details/recently-registered.md#the-asymptotically-sharp-quarter-threshold-for-the-overfull-conjecture) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-12-03-000115](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000115&version=1) |
 | [Clique decompositions of multipartite graphs and completion of mutually orthogonal Latin squares](details/recently-registered.md#clique-decompositions-of-multipartite-graphs-and-completion-of-mutually-orthogonal-latin-squares) | Barber et al. | [PDF](https://arxiv.org/pdf/1603.01043) | [10.1016/j.jcta.2017.04.005](https://doi.org/10.1016/j.jcta.2017.04.005) | [PALOMAR-2026-12-04-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000008&version=1) |
 | [Norin–Sun triangle-independent sets and cuts](details/recently-registered.md#norinsun-triangle-independent-sets-and-cuts) |  | — | — | [PALOMAR-2026-12-04-000042](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000042&version=1) |
-| [Tuza's conjecture for split graphs with a sufficiently large clique part](details/recently-registered.md#tuzas-conjecture-for-split-graphs-with-a-sufficiently-large-clique-part) |  | — | — | [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) |
 
 ## Notes
 
