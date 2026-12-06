@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**151 entries:** 23 from my own research and 128 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**152 entries:** 24 from my own research and 128 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,7 +10,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 > **A request.** I would like to post my own preprints on arXiv (math.CO). If you are an arXiv author eligible to endorse in math.CO and you find this library or my preprints of value, I would be very grateful if you could endorse me at <https://arxiv.org/auth/endorse?x=N8V4R6> (endorsement code `N8V4R6`). An endorsement only confirms that the work is appropriate for the subject area; it is not a review of the results. Thank you!
 
-This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (23 entries) comes from my own research, listed first below.
+This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (24 entries) comes from my own research, listed first below.
 
 ## Contents
 
@@ -22,7 +22,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Latinons series](#latinons-series) (2)
   * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (2)
   * [Dense vertex-transitive graphs series](#dense-vertex-transitive-graphs-series) (1)
-  * [Tuza's conjecture series](#tuzas-conjecture-series) (1)
+  * [Tuza's conjecture series](#tuzas-conjecture-series) (2)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
@@ -119,11 +119,12 @@ Exact spanning path and cycle partitions of dense connected vertex-transitive gr
 
 ### Tuza's conjecture series
 
-Tuza's conjecture (every graph has a triangle edge cover of size at most twice its triangle packing number) for split graphs whose clique part is sufficiently large. Research draft and Lean formalization in [jtraverso/tuza-norin-sun-palomar](https://github.com/jtraverso/tuza-norin-sun-palomar).
+Tuza's conjecture (every graph has a triangle edge cover of size at most twice its triangle packing number) for split graphs whose clique part is sufficiently large. A robust Norin–Sun cut inequality for marked graphs extends the tool behind it. Research draft and Lean formalization in [jtraverso/tuza-norin-sun-palomar](https://github.com/jtraverso/tuza-norin-sun-palomar).
 
 | Publication | PDF | DOI | Palomar |
 |---|---|---|---|
 | Research draft — [Tuza's conjecture for split graphs with a sufficiently large clique part](details/own-research.md#tuzas-conjecture-for-split-graphs-with-a-sufficiently-large-clique-part) | [Draft](https://github.com/jtraverso/tuza-norin-sun-palomar/blob/main/manuscript/tuza-split-draft.md) |  | [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) |
+| Paper — [A Robust Norin–Sun Inequality for Marked Graphs](details/own-research.md#a-robust-norinsun-inequality-for-marked-graphs) | [PDF](https://github.com/jtraverso/norin-sun-robust/blob/main/01_manuscript/norin-sun-en.pdf) | [10.5281/zenodo.24883965](https://doi.org/10.5281/zenodo.24883965) | [PALOMAR-2026-12-06-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000056&version=1) |
 
 ## Results by other authors
 

@@ -337,4 +337,14 @@ Palomar: [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=
 
 Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)
 
+## A Robust Norin–Sun Inequality for Marked Graphs
+
+Palomar: [PALOMAR-2026-12-06-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000056&version=1) (version 1) · code: [jtraverso/norin-sun-robust @ 3e5381c](https://github.com/jtraverso/norin-sun-robust/tree/3e5381cf3bedc4072417ee0bc709609f28b880e9) · [archived copy](https://github.com/PalomarArchive/jtraverso--norin-sun-robust--d14479c6ced0/tree/palomar/PALOMAR-2026-12-06-000056-v1/3e5381cf3bedc4072417ee0bc709609f28b880e9)
+
+**What is proved.** The quantitative cut inequality of Theorem 1 for sets of marked edges with conflicts.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *A Robust Norin–Sun Inequality for Marked Graphs*, Theorem 1. [doi:10.5281/zenodo.24883965](https://doi.org/10.5281/zenodo.24883965) · [free full text](https://doi.org/10.5281/zenodo.24883965) (Zenodo)
+
 [← Back to the list](../README.md)
