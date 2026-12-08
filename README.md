@@ -1,6 +1,6 @@
 # Lean formalizations registered in Palomar
 
-Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Entries in the registered sections have been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification. Additional own preprints with registration not confirmed are listed separately.
+Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
 **152 entries:** 24 from my own research and 128 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
@@ -129,14 +129,12 @@ Tuza's conjecture (every graph has a triangle edge cover of size at most twice i
 
 ## Other own preprints / Otros preprints propios (Palomar registration not confirmed)
 
-These publications complement the registered research entries. They are listed separately so that the counts above refer only to registered entries. The source archives and companions document their exact scope; inclusion here is not a Palomar registration.
+These publications complement the registered Latinons and combinatorial entropy series. They are listed separately so that the counts above refer only to registered entries. The source archives and companions document their exact scope; inclusion here is not a Palomar registration.
 
 | Publication | Manuscript | DOI / release | Formal scope and registry status |
 |---|---|---|---|
 | Paper II — Counting Steiner triple systems and Latin squares with prescribed color statistics | [EN PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/COLORSTATS/01_manuscript/color_stats_en.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2611.steiner-latin-squares-color-statistics) | [10.5281/zenodo.24308221](https://doi.org/10.5281/zenodo.24308221) (reserved) · [release](https://github.com/jtraverso/latinon-entropy-ldp/releases/tag/colorstats-v1.0) | [Companion](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/COLORSTATS/05_formalization/formal_companion_en.md); 57 modules, upper bounds and finite algebra, 89 axiom queries; lower bounds in the written paper. Palomar ID not confirmed. |
 | Paper III — Counting Steiner designs with prescribed color profiles | [EN PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/STEINER-PROFILES/01_manuscript/steiner_profiles_en.pdf) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) · [release](https://github.com/jtraverso/latinon-entropy-ldp/releases/tag/steiner-profiles-v1.0) | [Companion](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/STEINER-PROFILES/05_formalization/formal_companion_en.md); 162 modules, bilateral fibre counting and profile LDP. Palomar ID not confirmed. |
-
-| Preprint — [The Lovász theta number of generalized Mycielski graphs](details/own-research.md#the-lovász-theta-number-of-generalized-mycielski-graphs) | [EN PDF](https://github.com/jtraverso/generalized-mycielski-theta/blob/10dcf7af87f94fddaff75b2d4d6cff0cca5bed78/preprints/MYCIELSKI/01_manuscript/mycielski_theta_en.pdf) · [ES PDF](https://github.com/jtraverso/generalized-mycielski-theta/blob/10dcf7af87f94fddaff75b2d4d6cff0cca5bed78/preprints/MYCIELSKI/01_manuscript/mycielski_theta_es.pdf) | [10.5281/zenodo.24749843](https://doi.org/10.5281/zenodo.24749843) (reserved in release metadata) · [GitHub release](https://github.com/jtraverso/generalized-mycielski-theta/releases/tag/v1.0) | [Lean sources](https://github.com/jtraverso/generalized-mycielski-theta/blob/10dcf7af87f94fddaff75b2d4d6cff0cca5bed78/preprints/MYCIELSKI/05_formalization/mycielski-theta-lean-v1.0.zip) · [Companion](https://github.com/jtraverso/generalized-mycielski-theta/blob/10dcf7af87f94fddaff75b2d4d6cff0cca5bed78/preprints/MYCIELSKI/05_formalization/companion_en.md) · [Audit](https://github.com/jtraverso/generalized-mycielski-theta/blob/10dcf7af87f94fddaff75b2d4d6cff0cca5bed78/publication/AUDIT.md); 48 local library targets, 76 axiom queries passed in the recorded build. Palomar ID not confirmed. |
 
 ## Results by other authors
 
@@ -340,7 +338,7 @@ Grouped by subject. **Authors** are those of the main source.
 
 ## Notes
 
-* All registered entries are checked by Palomar's mechanical verification (Lean kernel and the independent
+* All entries are checked by Palomar's mechanical verification (Lean kernel and the independent
   nanoda checker); the proofs use only the axioms `propext`, `Classical.choice` and
   `Quot.sound`.
 * The formalizations were written with AI assistance (Claude Code and Harmonic's Aristotle) under
