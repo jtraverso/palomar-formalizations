@@ -23,6 +23,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Dense triangle decompositions series](#dense-triangle-decompositions-series) (2)
   * [Dense vertex-transitive graphs series](#dense-vertex-transitive-graphs-series) (1)
   * [Tuza's conjecture series](#tuzas-conjecture-series) (2)
+* [Other own preprints (Palomar registration not confirmed)](#other-own-preprints--otros-preprints-propios-palomar-registration-not-confirmed)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (8)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (30)
@@ -125,6 +126,15 @@ Tuza's conjecture (every graph has a triangle edge cover of size at most twice i
 |---|---|---|---|
 | Research draft — [Tuza's conjecture for split graphs with a sufficiently large clique part](details/own-research.md#tuzas-conjecture-for-split-graphs-with-a-sufficiently-large-clique-part) | [Draft](https://github.com/jtraverso/tuza-norin-sun-palomar/blob/main/manuscript/tuza-split-draft.md) |  | [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) |
 | Paper — [A Robust Norin–Sun Inequality for Marked Graphs](details/own-research.md#a-robust-norinsun-inequality-for-marked-graphs) | [PDF](https://github.com/jtraverso/norin-sun-robust/blob/main/01_manuscript/norin-sun-en.pdf) | [10.5281/zenodo.24883965](https://doi.org/10.5281/zenodo.24883965) | [PALOMAR-2026-12-06-000056](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-06-000056&version=1) |
+
+## Other own preprints / Otros preprints propios (Palomar registration not confirmed)
+
+These publications complement the registered Latinons and combinatorial entropy series. They are listed separately so that the counts above refer only to registered entries. The source archives and companions document their exact scope; inclusion here is not a Palomar registration.
+
+| Publication | Manuscript | DOI / release | Formal scope and registry status |
+|---|---|---|---|
+| Paper II — Counting Steiner triple systems and Latin squares with prescribed color statistics | [EN PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/COLORSTATS/01_manuscript/color_stats_en.pdf) · [alphaXiv](https://www.alphaxiv.org/abs/2611.steiner-latin-squares-color-statistics) | [10.5281/zenodo.24308221](https://doi.org/10.5281/zenodo.24308221) (reserved) · [release](https://github.com/jtraverso/latinon-entropy-ldp/releases/tag/colorstats-v1.0) | [Companion](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/COLORSTATS/05_formalization/formal_companion_en.md); 57 modules, upper bounds and finite algebra, 89 axiom queries; lower bounds in the written paper. Palomar ID not confirmed. |
+| Paper III — Counting Steiner designs with prescribed color profiles | [EN PDF](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/STEINER-PROFILES/01_manuscript/steiner_profiles_en.pdf) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) · [release](https://github.com/jtraverso/latinon-entropy-ldp/releases/tag/steiner-profiles-v1.0) | [Companion](https://github.com/jtraverso/latinon-entropy-ldp/blob/main/preprints/STEINER-PROFILES/05_formalization/formal_companion_en.md); 162 modules, bilateral fibre counting and profile LDP. Palomar ID not confirmed. |
 
 ## Results by other authors
 
