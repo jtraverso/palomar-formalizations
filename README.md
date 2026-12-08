@@ -334,3 +334,12 @@ Grouped by subject. **Authors** are those of the main source.
   `Quot.sound`.
 * The formalizations were written with AI assistance (Claude Code and Harmonic's Aristotle) under
   the author's direction; each entry's `formalization.yaml` describes the process.
+
+## Third-party formalizations built on this work
+
+Palomar entries by other authors that reuse code or results from the entries above (Apache-2.0), as
+declared in their own provenance records.
+
+| Entry | Author | What it builds on | Palomar |
+|---|---|---|---|
+| Baranyai's theorem with prescribed class sizes (the general form: classes of any prescribed sizes with balanced vertex degrees) | wispiANt | Adapts the matrix rounding lemma of [Baranyai's theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000003&version=1) (the k \| n case) and the finite max-flow/min-cut of [PALOMAR-2026-10-15-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-15-000008&version=1), with the original copyright header kept | [PALOMAR-2026-12-08-000034](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000034&version=1) |
