@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**154 entries:** 24 from my own research and 130 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**155 entries:** 24 from my own research and 131 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (17)
+  * [Recently registered](#recently-registered) (18)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -327,6 +327,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [The robust component structure of dense regular graphs in Lean](details/recently-registered.md#the-robust-component-structure-of-dense-regular-graphs-in-lean) | Kühn et al. | [PDF](https://arxiv.org/pdf/1401.0424) | — | [PALOMAR-2026-12-05-000049](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000049&version=1) |
 | [Shan's Towards the Overfull Conjecture in Lean](details/recently-registered.md#shans-towards-the-overfull-conjecture-in-lean) | Shan | [PDF](https://arxiv.org/pdf/2308.16808) | — | [PALOMAR-2026-12-04-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000009&version=1) |
 | [Hamilton decompositions of regular graphs close to two cliques (Csaba–Kühn–Lo–Osthus–Treglown, Theorem 1.3.3)](details/recently-registered.md#hamilton-decompositions-of-regular-graphs-close-to-two-cliques-csabakühnloosthustreglown-theorem-133) | Csaba et al. | [PDF](https://arxiv.org/pdf/1401.4159) | [10.1090/memo/1154](https://doi.org/10.1090/memo/1154) | [PALOMAR-2026-12-09-000030](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000030&version=1) |
+| [The lower bound r(4,t) = Ω(t³/log⁴ t) of Mattheus and Verstraëte](details/recently-registered.md#the-lower-bound-r4t--ωt³log⁴-t-of-mattheus-and-verstraëte) | Mattheus, Verstraëte | [PDF](https://arxiv.org/pdf/2306.04007) | — | [PALOMAR-2026-12-09-000039](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000039&version=1) |
 
 ## Notes
 
