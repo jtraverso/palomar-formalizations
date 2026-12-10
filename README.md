@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**158 entries:** 24 from my own research and 134 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**159 entries:** 24 from my own research and 135 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (21)
+  * [Recently registered](#recently-registered) (22)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -331,6 +331,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [A theorem about a contractible and light edge (Dvořák–Škrekovski)](details/recently-registered.md#a-theorem-about-a-contractible-and-light-edge-dvořákškrekovski) | Dvořák, Škrekovski | — | — | [PALOMAR-2026-12-10-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000013&version=1) |
 | [The Lovász theta number of generalized Mycielski graphs](details/recently-registered.md#the-lovász-theta-number-of-generalized-mycielski-graphs) |  | — | — | [PALOMAR-2026-12-10-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000019&version=1) |
 | [Counting Steiner designs with prescribed color profiles](details/recently-registered.md#counting-steiner-designs-with-prescribed-color-profiles) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24501236) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) | [PALOMAR-2026-12-10-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000027&version=1) |
+| [Weighted edge recoloring and 1-factorization across a cut](details/recently-registered.md#weighted-edge-recoloring-and-1-factorization-across-a-cut) | Gianini | — | — | [PALOMAR-2026-12-10-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000044&version=1) |
 
 ## Notes
 
