@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**159 entries:** 24 from my own research and 135 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**160 entries:** 24 from my own research and 136 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -34,10 +34,10 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (7)
   * [Decompositions and packings](#decompositions-and-packings) (9)
   * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (11)
-  * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
+  * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (22)
+  * [Recently registered](#recently-registered) (24)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -287,7 +287,6 @@ Grouped by subject. **Authors** are those of the main source.
 | [The Cauchy–Binet formula, Kirchhoff's matrix-tree theorem and Cayley's formula](details/algebraic-and-spectral-graph-theory.md#the-cauchybinet-formula-kirchhoffs-matrix-tree-theorem-and-cayleys-formula) | Kirchhoff | [PDF](https://zenodo.org/record/2242265) | [10.1002/andp.18471481202](https://doi.org/10.1002/andp.18471481202) | [PALOMAR-2026-10-16-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-16-000019&version=1) |
 | [Moore graphs of diameter two: the Hoffman–Singleton theorem](details/algebraic-and-spectral-graph-theory.md#moore-graphs-of-diameter-two-the-hoffmansingleton-theorem) | Hoffman, Singleton | — | [10.1147/rd.45.0497](https://doi.org/10.1147/rd.45.0497) | [PALOMAR-2026-10-17-000018](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-17-000018&version=1) |
 | [Spectral bounds on the chromatic and independence numbers](details/algebraic-and-spectral-graph-theory.md#spectral-bounds-on-the-chromatic-and-independence-numbers) | Collatz, Sinogowitz | — | [10.1007/BF02941924](https://doi.org/10.1007/BF02941924) | [PALOMAR-2026-10-18-000016](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-18-000016&version=1) |
-| [Lovász's bound on the Shannon capacity](details/algebraic-and-spectral-graph-theory.md#lovászs-bound-on-the-shannon-capacity) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1) |
 | [The expander mixing lemma and the Alon–Boppana bound](details/algebraic-and-spectral-graph-theory.md#the-expander-mixing-lemma-and-the-alonboppana-bound) | Alon, Chung | [PDF](https://doi.org/10.1016/0012-365x(88)90189-6) | [10.1016/0012-365X(88)90189-6](https://doi.org/10.1016/0012-365X(88)90189-6) | [PALOMAR-2026-10-22-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-22-000035&version=1) |
 | [The Graham–Pollak theorem](details/algebraic-and-spectral-graph-theory.md#the-grahampollak-theorem) | Graham, Pollak | — | [10.1002/j.1538-7305.1971.tb02618.x](https://doi.org/10.1002/j.1538-7305.1971.tb02618.x) | [PALOMAR-2026-10-23-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-23-000006&version=1) |
 
@@ -310,6 +309,7 @@ Grouped by subject. **Authors** are those of the main source.
 
 | Result | Authors | Paper | DOI | Palomar |
 |---|---|---|---|---|
+| [Lovász's bound on the Shannon capacity](details/recently-registered.md#lovászs-bound-on-the-shannon-capacity) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1) |
 | [Keevash, The existence of designs II: a counterexample to the symmetric octahedral decomposition lemma (Lemma 5.4, oct:lattice)](details/recently-registered.md#keevash-the-existence-of-designs-ii-a-counterexample-to-the-symmetric-octahedral-decomposition-lemma-lemma-54-octlattice) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-29-000097](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000097&version=1) |
 | [The Hilton–Hind theorem: the total colouring conjecture for graphs with Δ ≥ (3/4)|V|](details/recently-registered.md#the-hiltonhind-theorem-the-total-colouring-conjecture-for-graphs-with-δ--34v) | Hilton, Hind | [PDF](https://doi.org/10.1016/0012-365x(93)90329-r) | [10.1016/0012-365X(93)90329-R](https://doi.org/10.1016/0012-365X(93)90329-R) | [PALOMAR-2026-11-29-000113](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000113&version=1) |
 | [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=2) (v2) |
@@ -332,6 +332,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [The Lovász theta number of generalized Mycielski graphs](details/recently-registered.md#the-lovász-theta-number-of-generalized-mycielski-graphs) |  | — | — | [PALOMAR-2026-12-10-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000019&version=1) |
 | [Counting Steiner designs with prescribed color profiles](details/recently-registered.md#counting-steiner-designs-with-prescribed-color-profiles) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24501236) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) | [PALOMAR-2026-12-10-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000027&version=1) |
 | [Weighted edge recoloring and 1-factorization across a cut](details/recently-registered.md#weighted-edge-recoloring-and-1-factorization-across-a-cut) | Gianini | — | — | [PALOMAR-2026-12-10-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000044&version=1) |
+| [Robust positive semidefinite completion: compatible reserves and attained duality](details/recently-registered.md#robust-positive-semidefinite-completion-compatible-reserves-and-attained-duality) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) |
 
 ## Notes
 

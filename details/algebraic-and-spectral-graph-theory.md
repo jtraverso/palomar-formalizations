@@ -43,17 +43,6 @@ Palomar: [PALOMAR-2026-10-18-000016](https://palomar-registry.org/entry.html?id=
 
 </details>
 
-## Lovász's bound on the Shannon capacity
-
-Palomar: [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1) (version 1) · code: [jtraverso/lovasz-theta @ 2d506b5](https://github.com/jtraverso/lovasz-theta/tree/2d506b5abca378d9133b5e3f1264a5316843c9a7) · [archived copy](https://github.com/PalomarArchive/jtraverso--lovasz-theta--8c936f7e6f5c/tree/palomar/PALOMAR-2026-10-21-000003-v1/2d506b5abca378d9133b5e3f1264a5316843c9a7)
-
-**What is proved.** A Lean 4 / Mathlib formalization of Lovász's orthonormal-representation bound on the independence number (if u is an orthonormal representation of G with handle c and 1 ≤ t (c·u_i)² for every vertex, then α(G) ≤ t), of its multiplicativity under strong powers (α(G^⊠k) ≤ t^k), and of its application to the pentagon: α(C₅^⊠k)² ≤ 5^k for every k, Shannon's α(C₅^⊠2) = 5, and hence the Shannon capacity Θ(C₅) = √5. Mathlib has independence numbers but neither strong graph products nor the Shannon capacity.
-
-**Sources.**
-
-* L. Lovász, *On the Shannon capacity of a graph*, IEEE Transactions on Information Theory 25 (1979), 1–7. [doi:10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985)
-* C. E. Shannon, *The zero error capacity of a noisy channel*, IRE Transactions on Information Theory 2 (1956), 8–19. [doi:10.1109/TIT.1956.1056798](https://doi.org/10.1109/TIT.1956.1056798)
-
 ## The expander mixing lemma and the Alon–Boppana bound
 
 Palomar: [PALOMAR-2026-10-22-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-22-000035&version=1) (version 1) · code: [jtraverso/expander-spectral @ f96a998](https://github.com/jtraverso/expander-spectral/tree/f96a99893d4d31495af5f8d9e6181f7b4c91e0ba) · [archived copy](https://github.com/PalomarArchive/jtraverso--expander-spectral--c7934103ea1e/tree/palomar/PALOMAR-2026-10-22-000035-v1/f96a99893d4d31495af5f8d9e6181f7b4c91e0ba)
