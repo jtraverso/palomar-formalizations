@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**157 entries:** 24 from my own research and 133 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**158 entries:** 24 from my own research and 134 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (20)
+  * [Recently registered](#recently-registered) (21)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -330,6 +330,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [The lower bound r(4,t) = Ω(t³/log⁴ t) of Mattheus and Verstraëte](details/recently-registered.md#the-lower-bound-r4t--ωt³log⁴-t-of-mattheus-and-verstraëte) | Mattheus, Verstraëte | [PDF](https://arxiv.org/pdf/2306.04007) | — | [PALOMAR-2026-12-09-000039](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000039&version=1) |
 | [A theorem about a contractible and light edge (Dvořák–Škrekovski)](details/recently-registered.md#a-theorem-about-a-contractible-and-light-edge-dvořákškrekovski) | Dvořák, Škrekovski | — | — | [PALOMAR-2026-12-10-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000013&version=1) |
 | [The Lovász theta number of generalized Mycielski graphs](details/recently-registered.md#the-lovász-theta-number-of-generalized-mycielski-graphs) |  | — | — | [PALOMAR-2026-12-10-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000019&version=1) |
+| [Counting Steiner designs with prescribed color profiles](details/recently-registered.md#counting-steiner-designs-with-prescribed-color-profiles) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24501236) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) | [PALOMAR-2026-12-10-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000027&version=1) |
 
 ## Notes
 
