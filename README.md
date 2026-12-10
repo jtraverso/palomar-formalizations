@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**160 entries:** 24 from my own research and 136 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**161 entries:** 24 from my own research and 137 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (24)
+  * [Recently registered](#recently-registered) (25)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -333,6 +333,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Counting Steiner designs with prescribed color profiles](details/recently-registered.md#counting-steiner-designs-with-prescribed-color-profiles) | Gianini | [PDF](https://doi.org/10.5281/zenodo.24501236) | [10.5281/zenodo.24501236](https://doi.org/10.5281/zenodo.24501236) | [PALOMAR-2026-12-10-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000027&version=1) |
 | [Weighted edge recoloring and 1-factorization across a cut](details/recently-registered.md#weighted-edge-recoloring-and-1-factorization-across-a-cut) | Gianini | — | — | [PALOMAR-2026-12-10-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000044&version=1) |
 | [Robust positive semidefinite completion: compatible reserves and attained duality](details/recently-registered.md#robust-positive-semidefinite-completion-compatible-reserves-and-attained-duality) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) |
+| [Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization](details/recently-registered.md#sparse-positive-semidefinite-cones-and-matching-polytopes-exact-quadratic-optimization) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-12-10-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1) |
 
 ## Notes
 
