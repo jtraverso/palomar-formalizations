@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**162 entries:** 24 from my own research and 138 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**163 entries:** 24 from my own research and 139 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (26)
+  * [Recently registered](#recently-registered) (27)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -335,6 +335,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Robust positive semidefinite completion: compatible reserves and attained duality](details/recently-registered.md#robust-positive-semidefinite-completion-compatible-reserves-and-attained-duality) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-12-10-000054](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000054&version=1) |
 | [Sparse positive semidefinite cones and matching polytopes: exact quadratic optimization](details/recently-registered.md#sparse-positive-semidefinite-cones-and-matching-polytopes-exact-quadratic-optimization) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-12-10-000051](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000051&version=1) |
 | [Edge-disjoint Hamilton cycles in near-bipartite graphs (Csaba–Kühn–Lo–Osthus–Treglown, Theorem 1.3.8)](details/recently-registered.md#edge-disjoint-hamilton-cycles-in-near-bipartite-graphs-csabakühnloosthustreglown-theorem-138) | Csaba et al. | [PDF](https://arxiv.org/pdf/1401.4159) | [10.1090/memo/1154](https://doi.org/10.1090/memo/1154) | [PALOMAR-2026-12-11-000031](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000031&version=1) |
+| [Poisson bounds for marked matchings and the optimal retained mass](details/recently-registered.md#poisson-bounds-for-marked-matchings-and-the-optimal-retained-mass) |  | — | — | [PALOMAR-2026-12-11-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000022&version=1) |
 
 ## Notes
 
