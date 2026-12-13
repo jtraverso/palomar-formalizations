@@ -314,7 +314,7 @@ Palomar: [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=
 
 ## The exact Steiner triple system codegree threshold and stability of the Lee obstruction
 
-Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=1) (version 1) · code: [jtraverso/dense-triangle-decompositions @ 5cb3e01](https://github.com/jtraverso/dense-triangle-decompositions/tree/5cb3e01f37f4cfb80c63ece2fc6a9126fca31227) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-12-04-000080-v1/5cb3e01f37f4cfb80c63ece2fc6a9126fca31227)
+Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=2) (version 2) · code: [jtraverso/dense-triangle-decompositions @ eb3ab75](https://github.com/jtraverso/dense-triangle-decompositions/tree/eb3ab75f85d5b535dede72be1bf3eb6a0365723e) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-12-04-000080-v2/eb3ab75f85d5b535dede72be1bf3eb6a0365723e)
 
 **What is proved.** Joint formalization of Theorem 1.1 of Paper A and the main uniform counting theorem of Paper B. The Challenge states both results for a graph with a prescribed family of faces.
 
