@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**168 entries:** 24 from my own research and 144 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**169 entries:** 24 from my own research and 145 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (32)
+  * [Recently registered](#recently-registered) (33)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -341,6 +341,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [A quadratic model with strict normal crossings for an explicit toric pencil](details/recently-registered.md#a-quadratic-model-with-strict-normal-crossings-for-an-explicit-toric-pencil) | Gianini | — | — | [PALOMAR-2026-12-14-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000001&version=1) |
 | [Ohba's conjecture: chromatic-choosability of graphs on at most 2χ(G)+1 vertices (Noel–Reed–Wu)](details/recently-registered.md#ohbas-conjecture-chromatic-choosability-of-graphs-on-at-most-2χg1-vertices-noelreedwu) | Noel, Reed, Wu | [PDF](https://arxiv.org/pdf/1211.1999) | [10.1002/jgt.21819](https://doi.org/10.1002/jgt.21819) | [PALOMAR-2026-12-14-000035](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000035&version=1) |
 | [Girão–Narayanan: subgraphs of large connectivity and chromatic number](details/recently-registered.md#girãonarayanan-subgraphs-of-large-connectivity-and-chromatic-number) | Girão, Narayanan | [PDF](https://arxiv.org/pdf/2004.00533) | [10.1112/blms.12569](https://doi.org/10.1112/blms.12569) | [PALOMAR-2026-12-16-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-16-000045&version=1) |
+| [Linear edge bounds for graph linkages (Thomas–Wollan, constant 8)](details/recently-registered.md#linear-edge-bounds-for-graph-linkages-thomaswollan-constant-8) | Thomas, Wollan | [PDF](https://doi.org/10.1016/j.ejc.2004.02.013) | [10.1016/j.ejc.2004.02.013](https://doi.org/10.1016/j.ejc.2004.02.013) | [PALOMAR-2026-12-18-000028](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000028&version=1) |
 
 ## Notes
 
