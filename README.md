@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**173 entries:** 24 from my own research and 149 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**174 entries:** 24 from my own research and 150 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (37)
+  * [Recently registered](#recently-registered) (38)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -346,6 +346,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Bipartite robust decomposition through fixed special path systems](details/recently-registered.md#bipartite-robust-decomposition-through-fixed-special-path-systems) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270) | [10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) | [PALOMAR-2026-12-19-000079](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000079&version=1) |
 | [Block allocation for sparse semidefinite images: rational optimization and Poisson matching laws](details/recently-registered.md#block-allocation-for-sparse-semidefinite-images-rational-optimization-and-poisson-matching-laws) | Gianini | [PDF](https://doi.org/10.5281/zenodo.25058093) | [10.5281/zenodo.25058093](https://doi.org/10.5281/zenodo.25058093) | [PALOMAR-2026-12-19-000289](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000289&version=1) |
 | [The 1-factorization and Hamilton decomposition conjectures for large graphs (Csaba–Kühn–Lo–Osthus–Treglown)](details/recently-registered.md#the-1-factorization-and-hamilton-decomposition-conjectures-for-large-graphs-csabakühnloosthustreglown) | Csaba et al. | [PDF](https://arxiv.org/pdf/1401.4159) | [10.1090/memo/1154](https://doi.org/10.1090/memo/1154) | [PALOMAR-2026-12-19-000303](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000303&version=1) |
+| [Lovász (1968): every graph decomposes into at most ⌊n/2⌋ paths and cycles](details/recently-registered.md#lovász-1968-every-graph-decomposes-into-at-most-n2-paths-and-cycles) | Lovász | — | — | [PALOMAR-2026-12-19-000316](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000316&version=1) |
 
 ## Notes
 
