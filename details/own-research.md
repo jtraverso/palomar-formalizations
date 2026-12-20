@@ -255,7 +255,7 @@ Palomar: [PALOMAR-2026-11-23-000028](https://palomar-registry.org/entry.html?id=
 
 ## Physical host recovery and gap preservation after random crossing-edge deletions
 
-Palomar: [PALOMAR-2026-11-26-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000005&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap @ 211344a](https://github.com/jtraverso/split-clique-partition-gap/tree/211344a482c4f94fc8b3101cf039f10827180b96) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap--6582873a5c40/tree/palomar/PALOMAR-2026-11-26-000005-v1/211344a482c4f94fc8b3101cf039f10827180b96)
+Palomar: [PALOMAR-2026-11-26-000005](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-26-000005&version=1) (version 1) · code: [jtraverso/split-clique-partition-gap @ 211344a](https://github.com/jtraverso/split-clique-partition-gap/tree/211344a482c4f94fc8b3101cf039f10827180b96/formalization/SplitGapIII) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-partition-gap--6582873a5c40/tree/palomar/PALOMAR-2026-11-26-000005-v1/211344a482c4f94fc8b3101cf039f10827180b96)
 
 **What is proved.** At every sufficiently large order n, we construct a split graph with an integral–fractional clique-partition gap of order at least (pn)^(3/2). If p^2 n exceeds an explicit constant times log n, independent survival of crossing edges with probability p leaves, with probability at least 1 - 2 n^(-8), both a complete physical reassignment and the same gap. The accompanying bipartite lemma explicitly chooses each host from its own surviving list.
 
@@ -314,14 +314,20 @@ Palomar: [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=
 
 ## The exact Steiner triple system codegree threshold and stability of the Lee obstruction
 
-Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=2) (version 2) · code: [jtraverso/dense-triangle-decompositions @ eb3ab75](https://github.com/jtraverso/dense-triangle-decompositions/tree/eb3ab75f85d5b535dede72be1bf3eb6a0365723e) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-12-04-000080-v2/eb3ab75f85d5b535dede72be1bf3eb6a0365723e)
+Palomar: [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=2) (version 2) · code: [jtraverso/dense-triangle-decompositions @ eb3ab75](https://github.com/jtraverso/dense-triangle-decompositions/tree/eb3ab75f85d5b535dede72be1bf3eb6a0365723e/palomar/rigidity) · [archived copy](https://github.com/PalomarArchive/jtraverso--dense-triangle-decompositions--fca070b97e45/tree/palomar/PALOMAR-2026-12-04-000080-v2/eb3ab75f85d5b535dede72be1bf3eb6a0365723e)
 
-**What is proved.** Joint formalization of Theorem 1.1 of Paper A and the main uniform counting theorem of Paper B. The Challenge states both results for a graph with a prescribed family of faces.
+**What is proved.** Lean formalization of three complete-skeleton results of Paper C, each for every sufficiently large order n with n mod 6 in {1, 3} (an unspecified threshold N, existentially quantified). (1) Exact threshold: on the complete graph K_n, every three-uniform hypergraph with minimum pair codegree at least floor(3n/4) - 1 has a Steiner triple system, and some hypergraph with minimum pair codegree at least floor(3n/4) - 2 has none. (2) Face stability: if a Steiner-triple-system-free hypergraph has at most M missing completions per pair with 200 M <= 51 n, then some system-free hypergraph of minimum codegree at least floor(3n/4) - 2 is within symmetric-difference distance C(n,2)(4M+2-n)/3 + (4M-n)C(n-1,2) (natural-number truncated subtraction and division). (3) Maximal obstructions (version 2): under the same hypotheses, if the hypergraph is moreover inclusion-maximal among system-free hypergraphs on the same vertex set, then it is exactly the full Lee support of a four-coloring c with all class sizes at most M and Lee charge two on the complete edge set: its faces are exactly the triples whose colors in F_2^2 have nonzero sum.
 
 **Sources.**
 
-* Juan Pablo Traverso Gianini, *Integral triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
-* Juan Pablo Traverso Gianini, *Maximum-entropy enumeration of triangle decompositions in dense simplicial complexes*, Preprint 1.0, Theorem 1.1.
+* Juan Pablo Traverso Gianini, *The exact Steiner triple system codegree threshold and stability of the Lee obstruction*, Preprint 1.0, Theorems 1.1 and 1.2 and Corollary 1.3. [doi:10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612) · [free full text](https://doi.org/10.5281/zenodo.24788612) (Zenodo)
+* Hyunwoo Lee, *Towards a high-dimensional Dirac's theorem*, Proposition 1.7, four-class construction. [doi:10.1137/24M1659509](https://doi.org/10.1137/24M1659509) · [free full text](https://arxiv.org/pdf/2310.15909)
+
+<details><summary>Background references</summary>
+
+* Michelle Delcourt, Thomas Lesgourgues, Luke Postle, *Triangle decompositions of two-dimensional simplicial complexes*, Corollary 1.6, asymptotic codegree bound. [doi:10.48550/arXiv.2611.28360](https://doi.org/10.48550/arXiv.2611.28360) · [free full text](https://arxiv.org/pdf/2611.28360)
+
+</details>
 
 ## Exact spanning path and cycle partitions in dense vertex-transitive graphs
 
@@ -335,7 +341,13 @@ Palomar: [PALOMAR-2026-12-03-000114](https://palomar-registry.org/entry.html?id=
 
 ## Tuza's conjecture for split graphs with a sufficiently large clique part
 
-Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)
+Palomar: [PALOMAR-2026-12-04-000062](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000062&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5750fc5](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5750fc5303e03bace6719508802949acb113e406/tuza) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000062-v1/5750fc5303e03bace6719508802949acb113e406)
+
+**What is proved.** For any split graph with a specified sufficiently large clique part, the triangle covering number is at most twice the packing number. The Lean package proves the eventual residual cut implication and the reference bound of tower height 58.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Tuza's conjecture for split graphs with a sufficiently large clique part*, Research draft v0.4, Theorems 1 and 1a and Appendix A.
 
 ## A Robust Norin–Sun Inequality for Marked Graphs
 
