@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**176 entries:** 24 from my own research and 152 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**177 entries:** 24 from my own research and 153 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,7 +37,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (40)
+  * [Recently registered](#recently-registered) (41)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
 
@@ -349,6 +349,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Lovász (1968): every graph decomposes into at most ⌊n/2⌋ paths and cycles](details/recently-registered.md#lovász-1968-every-graph-decomposes-into-at-most-n2-paths-and-cycles) | Lovász | — | — | [PALOMAR-2026-12-19-000316](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000316&version=1) |
 | [Frieze (1985): the weight of a random minimum spanning tree tends to ζ(3)/D](details/recently-registered.md#frieze-1985-the-weight-of-a-random-minimum-spanning-tree-tends-to-ζ3d) | Frieze | [PDF](https://doi.org/10.1016/0166-218x(85)90058-7) | [10.1016/0166-218X(85)90058-7](https://doi.org/10.1016/0166-218X(85)90058-7) | [PALOMAR-2026-12-20-000043](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000043&version=1) |
 | [Kahn (1996): list edge colouring with (1 + o(1))Δ colours, via Vu's conjecture](details/recently-registered.md#kahn-1996-list-edge-colouring-with-1--o1δ-colours-via-vus-conjecture) | Kahn | [PDF](https://www.sciencedirect.com/science/article/pii/S0097316596900011/pdf) | [10.1006/jcta.1996.0001](https://doi.org/10.1006/jcta.1996.0001) | [PALOMAR-2026-12-21-000100](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000100&version=1) |
+| [The exact factorial reserve for two marked blocks and an eight-vertex bank](details/recently-registered.md#the-exact-factorial-reserve-for-two-marked-blocks-and-an-eight-vertex-bank) | Traverso Gianini | — | — | [PALOMAR-2026-12-24-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000013&version=1) |
 
 ## Notes
 
