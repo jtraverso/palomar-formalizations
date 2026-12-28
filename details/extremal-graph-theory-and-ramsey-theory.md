@@ -82,4 +82,24 @@ Palomar: [PALOMAR-2026-11-01-000011](https://palomar-registry.org/entry.html?id=
 
 </details>
 
+## The lower bound r(4,t) = Ω(t³/log⁴ t) of Mattheus and Verstraëte
+
+Palomar: [PALOMAR-2026-12-09-000039](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000039&version=1) (version 1) · code: [jtraverso/mattheus-verstraete-r4t @ c3fb365](https://github.com/jtraverso/mattheus-verstraete-r4t/tree/c3fb365fc37dd24b844dc483d4993eae2df3c18b) · [archived copy](https://github.com/PalomarArchive/jtraverso--mattheus-verstraete-r4t--39bf0784cf77/tree/palomar/PALOMAR-2026-12-09-000039-v1/c3fb365fc37dd24b844dc483d4993eae2df3c18b)
+
+**What is proved.** A Lean 4 / Mathlib proof of the lower bound in Mattheus–Verstraëte, The asymptotics of r(4,t) (Ann. of Math. 2024): for every t ≥ 2^64 and every n ≤ t³/(2^50 log⁴ t) there is a graph on n vertices with no K₄ and no independent set of size t (r4t_explicit, and the Ω-form r4t_lower_bound). Also proved: Theorem 3 (for every prime q ≥ 2^40 a K₄-free graph on q³(q-1) vertices in which every set X of at least 256q² vertices spans at least |X|(|X|-1)/(128q) ordered adjacent pairs) and Proposition 1 (O'Nan: no O'Nan configuration among the affine secants of the Hermitian curve y^q + y = x^(q+1) over GF(q²), q prime). The proof follows the paper: affine Hermitian unital over GF(q²) (norm and trace fibre counts by root counting), O'Nan by the Gram-determinant argument, random complete bipartite graphs in the point cliques (counted over all colourings, no measure theory), the lower-tail bound proved through an exponential-moment bound for balanced binomials instead of Hoeffding–Azuma, Lemmas 1–2 on small/medium/large cliques, the union bound, averaging to larger sets, Kleitman–Winston counting of independent sets, averaging over k-subsets instead of Bernoulli sampling, and Bertrand's postulate. Explicit constants differ from the paper's (stated in the statements). Only primes q are used.
+
+**Sources.**
+
+* Sam Mattheus, Jacques Verstraëte, *The asymptotics of r(4,t)*, Annals of Mathematics 199 (2024); arXiv:2306.04007v5: Theorem 1 (lower bound), Theorem 3, Propositions 1, 2, 4, Lemmas 1–3. [free full text](https://arxiv.org/pdf/2306.04007) (arXiv)
+
+## Norin–Sun triangle-independent sets and cuts
+
+Palomar: [PALOMAR-2026-12-04-000042](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000042&version=1) (version 1) · code: [jtraverso/tuza-norin-sun-palomar @ 5d833fa](https://github.com/jtraverso/tuza-norin-sun-palomar/tree/5d833fa6ce86fdfe27b98da9b041190994d25d37/norin-sun) · [archived copy](https://github.com/PalomarArchive/jtraverso--tuza-norin-sun-palomar--d607e41e5384/tree/palomar/PALOMAR-2026-12-04-000042-v1/5d833fa6ce86fdfe27b98da9b041190994d25d37)
+
+**What is proved.** An independent Lean proof of the Norin–Sun cut inequality, attainment for balanced bipartite joins, and an induced-component condition at equality.
+
+**Sources.**
+
+* Sergey Norin, Yue Ru Sun, *Triangle-independent sets vs. cuts*, Theorem 4 and Section 2.3. [free full text](https://arxiv.org/pdf/1602.04370) (arXiv)
+
 [← Back to the list](../README.md)

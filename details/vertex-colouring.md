@@ -141,4 +141,14 @@ Palomar: [PALOMAR-2026-10-28-000009](https://palomar-registry.org/entry.html?id=
 
 * Richard P. Stanley, *Acyclic orientations of graphs*, Discrete Mathematics 5 (1973), 171–178; author-hosted 2006 reprint at https://math.mit.edu/~rstan/pubs/pubfiles/18.pdf. [doi:10.1016/0012-365X(73)90108-8](https://doi.org/10.1016/0012-365X(73)90108-8) · [free full text](https://www.sciencedirect.com/science/article/pii/0012365X73901088/pdf)
 
+## Kostochka–Yancey: Ore's conjecture is almost true (edges of k-critical graphs, all k ≥ 4)
+
+Palomar: [PALOMAR-2026-12-03-000046](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000046&version=1) (version 1) · code: [jtraverso/kostochka-yancey-k-critical @ 1772998](https://github.com/jtraverso/kostochka-yancey-k-critical/tree/1772998defc1045f71670f17066c4ce052aba809) · [archived copy](https://github.com/PalomarArchive/jtraverso--kostochka-yancey-k-critical--fdfec8932a35/tree/palomar/PALOMAR-2026-12-03-000046-v1/1772998defc1045f71670f17066c4ce052aba809)
+
+**What is proved.** A Lean 4 / Mathlib proof of Theorem 3 of A. V. Kostochka and M. Yancey, "Ore's conjecture is almost true" (J. Combin. Theory Ser. B 109 (2014)): for every k ≥ 4, every k-critical graph G on n vertices has at least ⌈((k+1)(k-2)n - k(k-3)) / (2(k-1))⌉ edges (KYGeneralThm.kostochka_yancey; integer form kostochka_yancey_int). A graph is k-critical if it is not (k-1)-colourable but every proper subgraph (G.Subgraph different from ⊤) is (k-1)-colourable (KYGeneralThm.IsCritical). Also proved: the existence part of Theorem 5 (a graph all of whose nonempty vertex sets W satisfy (k-2)(k+1)|W| - 2(k-1)e(G[W]) > k(k-3) is (k-1)-colourable, KYGeneralThm.colorable_of_sparse) and the sharpness of the bound for n = k (K_k is k-critical and attains it, isCritical_top and top_attains). The proof follows the potential method of the paper: a minimal counterexample in the order "fewer edges, or as many edges and more pairs of vertices with equal closed neighbourhoods"; the graph Y(G,R,φ) and Claims 14, 15 and 17 (with Lemma 16); Claims 18, 20, 21; kernel-perfect orientations, Hall's theorem, Lemma 10 and Corollary 11; the cases k = 5 (Claims 24–29) and k ≥ 6 (Claims 30–36, discharging with rational charges). The case k = 4 is imported from the registered formalization of Kostochka–Yancey's "Ore's conjecture for k = 4" (PALOMAR-2026-10-13-000005, pinned lake dependency).
+
+**Sources.**
+
+* Alexandr V. Kostochka, Matthew Yancey, *Ore's conjecture is almost true*, J. Combin. Theory Ser. B 109 (2014) 73–101: Theorem 3, Theorem 5 (existence of the colouring), Sections 2–4 (Lemmas 8–10, Corollary 11, Claims 12–36), the case n = k of Theorem 37. [free full text](https://arxiv.org/pdf/1209.1050) (arXiv)
+
 [← Back to the list](../README.md)
