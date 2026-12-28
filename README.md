@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**177 entries:** 24 from my own research and 153 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**174 entries:** 24 from my own research and 150 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -37,9 +37,11 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (5)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
-  * [Recently registered](#recently-registered) (41)
+  * [Recently registered](#recently-registered) (40)
 * [All entries by registration date](registration-log.md)
 * [Notes](#notes)
+* [Third-party formalizations built on this work](#third-party-formalizations-built-on-this-work)
+* [Cited in](#cited-in)
 
 ## My own research
 
@@ -166,7 +168,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Chen–Shan balanced reserves and disjoint matching packings](details/edge-colouring-and-list-colouring.md#chenshan-balanced-reserves-and-disjoint-matching-packings) | Chen, Shan | [PDF](https://arxiv.org/pdf/2611.32763) | — | [PALOMAR-2026-11-27-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-27-000009&version=1) |
 | [Walecki's decompositions of complete graphs into Hamiltonian cycles and paths](details/edge-colouring-and-list-colouring.md#waleckis-decompositions-of-complete-graphs-into-hamiltonian-cycles-and-paths) | Lucas | — | — | [PALOMAR-2026-11-08-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000007&version=1) |
 | [Fournier's theorem: graphs whose maximum-degree vertices induce a forest are of class one](details/edge-colouring-and-list-colouring.md#fourniers-theorem-graphs-whose-maximum-degree-vertices-induce-a-forest-are-of-class-one) | Fournier | — | — | [PALOMAR-2026-11-08-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-08-000009&version=1) |
-| [Chetwynd–Hilton 1989: regular graphs of degree at least ½(√7 − 1)|V| are 1-factorizable](details/edge-colouring-and-list-colouring.md#chetwyndhilton-1989-regular-graphs-of-degree-at-least-½7--1v-are-1-factorizable) | Chetwynd, Hilton | [PDF](https://doi.org/10.1016/0012-365x(89)90082-4) | [10.1016/0012-365X(89)90082-4](https://doi.org/10.1016/0012-365X(89)90082-4) | [PALOMAR-2026-11-12-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000006&version=1) |
+| [Chetwynd–Hilton 1989: regular graphs of degree at least ½(√7 − 1)\|V\| are 1-factorizable](details/edge-colouring-and-list-colouring.md#chetwyndhilton-1989-regular-graphs-of-degree-at-least-½7--1v-are-1-factorizable) | Chetwynd, Hilton | [PDF](https://doi.org/10.1016/0012-365x(89)90082-4) | [10.1016/0012-365X(89)90082-4](https://doi.org/10.1016/0012-365X(89)90082-4) | [PALOMAR-2026-11-12-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000006&version=1) |
 | [Graphs whose core has maximum degree two: Hilton–Zhao structure and the Cariolaro–Cariolaro theorem](details/edge-colouring-and-list-colouring.md#graphs-whose-core-has-maximum-degree-two-hiltonzhao-structure-and-the-cariolarocariolaro-theorem) | Hilton, Zhao | — | — | [PALOMAR-2026-11-12-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000007&version=1) |
 | [Erdős–Wilson: almost every graph is of class one](details/edge-colouring-and-list-colouring.md#erdőswilson-almost-every-graph-is-of-class-one) | Erdős, Wilson | [PDF](https://doi.org/10.1016/0095-8956(77)90039-9) | [10.1016/0095-8956(77)90039-9](https://doi.org/10.1016/0095-8956(77)90039-9) | [PALOMAR-2026-11-12-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000008&version=1) |
 | [Vizing's adjacency lemma, the multifan lemma and Kierstead's lemma, as a standalone module](details/edge-colouring-and-list-colouring.md#vizings-adjacency-lemma-the-multifan-lemma-and-kiersteads-lemma-as-a-standalone-module) | Vizing | [PDF](https://www.sciencedirect.com/science/article/pii/0095895684900224/pdf) | [10.1016/0095-8956(84)90022-4](https://doi.org/10.1016/0095-8956(84)90022-4) | [PALOMAR-2026-11-12-000012](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-12-000012&version=1) |
@@ -272,7 +274,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Counting Steiner triple systems: Wilson (1974) and Linial–Luria (2013)](details/designs-set-systems-and-discrepancy.md#counting-steiner-triple-systems-wilson-1974-and-linialluria-2013) | Wilson | [PDF](https://www.tandfonline.com/doi/abs/10.4169/000298910X523380) | [10.1007/BF01215371](https://doi.org/10.1007/BF01215371) | [PALOMAR-2026-10-22-000017](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-22-000017&version=2) (v2) |
 | [Keevash, Counting designs, Theorem 2.1: triangle decompositions of typical graphs](details/designs-set-systems-and-discrepancy.md#keevash-counting-designs-theorem-21-triangle-decompositions-of-typical-graphs) | Keevash | [PDF](https://arxiv.org/pdf/1504.02909) | — | [PALOMAR-2026-11-14-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-14-000022&version=2) (v2) |
 | [Keevash, The existence of designs II, Lemma 3.8 (ext*): extensions in the random algebraic template](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-lemma-38-ext-extensions-in-the-random-algebraic-template) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-17-000009](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-17-000009&version=1) |
-| [Keevash, The existence of designs II: Lemma e|E (two-sided) and the thinning probability of the nibble](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-lemma-ee-two-sided-and-the-thinning-probability-of-the-nibble) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-18-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000002&version=1) |
+| [Keevash, The existence of designs II: Lemma e\|E (two-sided) and the thinning probability of the nibble](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-lemma-ee-two-sided-and-the-thinning-probability-of-the-nibble) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-18-000002](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-18-000002&version=1) |
 | [Keevash, The existence of designs II: Lemma kahn+ with equal weights, and the nibble matching for [0,1]-valued tests](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-lemma-kahn-with-equal-weights-and-the-nibble-matching-for-01-valued-tests) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-19-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-19-000022&version=1) |
 | [Keevash, The existence of designs II: Lemma dom (Freedman's inequality) for independent uniform permutations](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-lemma-dom-freedmans-inequality-for-independent-uniform-permutations) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-25-000007](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-25-000007&version=1) |
 | [The Hilton–Milner theorem](details/designs-set-systems-and-discrepancy.md#the-hiltonmilner-theorem) | Hilton, Milner | — | [10.1093/qmath/18.1.369](https://doi.org/10.1093/qmath/18.1.369) | [PALOMAR-2026-10-28-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-28-000001&version=1) |
@@ -311,12 +313,11 @@ Grouped by subject. **Authors** are those of the main source.
 |---|---|---|---|---|
 | [Lovász's bound on the Shannon capacity](details/recently-registered.md#lovászs-bound-on-the-shannon-capacity) | Lovász | — | [10.1109/TIT.1979.1055985](https://doi.org/10.1109/TIT.1979.1055985) | [PALOMAR-2026-10-21-000003](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-21-000003&version=1) |
 | [Keevash, The existence of designs II: a counterexample to the symmetric octahedral decomposition lemma (Lemma 5.4, oct:lattice)](details/recently-registered.md#keevash-the-existence-of-designs-ii-a-counterexample-to-the-symmetric-octahedral-decomposition-lemma-lemma-54-octlattice) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-29-000097](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000097&version=1) |
-| [The Hilton–Hind theorem: the total colouring conjecture for graphs with Δ ≥ (3/4)|V|](details/recently-registered.md#the-hiltonhind-theorem-the-total-colouring-conjecture-for-graphs-with-δ--34v) | Hilton, Hind | [PDF](https://doi.org/10.1016/0012-365x(93)90329-r) | [10.1016/0012-365X(93)90329-R](https://doi.org/10.1016/0012-365X(93)90329-R) | [PALOMAR-2026-11-29-000113](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000113&version=1) |
+| [The Hilton–Hind theorem: the total colouring conjecture for graphs with Δ ≥ (3/4)\|V\|](details/recently-registered.md#the-hiltonhind-theorem-the-total-colouring-conjecture-for-graphs-with-δ--34v) | Hilton, Hind | [PDF](https://doi.org/10.1016/0012-365x(93)90329-r) | [10.1016/0012-365X(93)90329-R](https://doi.org/10.1016/0012-365X(93)90329-R) | [PALOMAR-2026-11-29-000113](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000113&version=1) |
 | [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=2) (v2) |
 | [The crossing lemma for good drawings (Ajtai–Chvátal–Newborn–Szemerédi, Leighton)](details/recently-registered.md#the-crossing-lemma-for-good-drawings-ajtaichvátalnewbornszemerédi-leighton) | Ajtai et al. | — | [10.1016/S0304-0208(08)73484-4](https://doi.org/10.1016/S0304-0208(08)73484-4) | [PALOMAR-2026-11-30-000006](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000006&version=1) |
 | [The Frankl–Wilson theorems: modular restricted intersections and the chromatic number of ℝⁿ](details/recently-registered.md#the-franklwilson-theorems-modular-restricted-intersections-and-the-chromatic-number-of-ℝⁿ) | Frankl, Wilson | — | [10.1007/BF02579457](https://doi.org/10.1007/BF02579457) | [PALOMAR-2026-11-30-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000019&version=1) |
 | [Hamilton decompositions of dense regular graphs (Kühn–Osthus)](details/recently-registered.md#hamilton-decompositions-of-dense-regular-graphs-kühnosthus) | Kühn, Osthus | [PDF](https://doi.org/10.1016/j.jctb.2013.10.006) | [10.1016/j.jctb.2013.10.006](https://doi.org/10.1016/j.jctb.2013.10.006) | [PALOMAR-2026-11-30-000040](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000040&version=1) |
-| [Linear arboricity of complete graphs, complete bipartite graphs and forests (Akiyama–Exoo–Harary 1980)](details/recently-registered.md#linear-arboricity-of-complete-graphs-complete-bipartite-graphs-and-forests-akiyamaexooharary-1980) | Akiyama, Exoo, Harary | — | — | [PALOMAR-2026-11-29-000141](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000141&version=2) (v2) |
 | [The Johansson–Molloy theorem: list colouring triangle-free graphs with (1 + ε) Δ / ln Δ colours](details/recently-registered.md#the-johanssonmolloy-theorem-list-colouring-triangle-free-graphs-with-1--ε-δ--ln-δ-colours) | Molloy | [PDF](https://arxiv.org/pdf/1701.09133) | — | [PALOMAR-2026-12-03-000027](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000027&version=1) |
 | [Hamilton cycles in dense vertex-transitive graphs (Christofides–Hladký–Máthé 2014)](details/recently-registered.md#hamilton-cycles-in-dense-vertex-transitive-graphs-christofideshladkýmáthé-2014) | Christofides, Hladký, Máthé | [PDF](https://arxiv.org/pdf/1008.2193) | [10.1016/j.jctb.2014.05.001](https://doi.org/10.1016/j.jctb.2014.05.001) | [PALOMAR-2026-12-03-000045](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000045&version=1) |
 | [Kostochka–Yancey: Ore's conjecture is almost true (edges of k-critical graphs, all k ≥ 4)](details/recently-registered.md#kostochkayancey-ores-conjecture-is-almost-true-edges-of-k-critical-graphs-all-k--4) | Kostochka, Yancey | [PDF](https://arxiv.org/pdf/1209.1050) | — | [PALOMAR-2026-12-03-000046](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000046&version=1) |
@@ -361,9 +362,47 @@ Grouped by subject. **Authors** are those of the main source.
 
 ## Third-party formalizations built on this work
 
-Palomar entries by other authors that reuse code or results from the entries above (Apache-2.0), as
-declared in their own provenance records.
+Work by other authors that reuses code from the entries above (Apache-2.0), as declared in their own
+provenance records or file headers.
+
+### Registered in Palomar
 
 | Entry | Author | What it builds on | Palomar |
 |---|---|---|---|
+| Wilson's theorem for clique decompositions | Gabriel Dahia | Adapts 17 files of [pseudorandom-hypergraph-matchings](https://github.com/jtraverso/pseudorandom-hypergraph-matchings), with the original copyright kept: the Ehard–Glock–Joos theorem gives the approximate packing, and the concentration theorem for random colourings gives the random reserve | [PALOMAR-2026-12-13-000015](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-13-000015&version=1) |
+| An induced path whose edge deletion preserves vertex connectivity | ymontenegro | Builds on [thomas-wollan-linkage](https://github.com/jtraverso/thomas-wollan-linkage) (eleven modules, unchanged) and on Menger's theorem from [menger-hamiltonian](https://github.com/jtraverso/menger-hamiltonian) | [PALOMAR-2026-12-20-000155](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-20-000155&version=1) |
 | Baranyai's theorem with prescribed class sizes (the general form: classes of any prescribed sizes with balanced vertex degrees) | wispiANt | Adapts the matrix rounding lemma of [Baranyai's theorem](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-06-000003&version=1) (the k \| n case) and the finite max-flow/min-cut of [PALOMAR-2026-10-15-000008](https://palomar-registry.org/entry.html?id=PALOMAR-2026-10-15-000008&version=1), with the original copyright header kept | [PALOMAR-2026-12-08-000034](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-08-000034&version=1) |
+
+### Public repositories
+
+| Project | Author | What it builds on |
+|---|---|---|
+| [Exact packing of transitive triples in large tournaments](https://github.com/wispiANt/lean-proofs/tree/main/exact-tt3-packing) | wispiANt | Imports, as Lake dependencies, Theorem T of [Triangle decompositions III](https://github.com/jtraverso/physical-typed-absorption) and [cdr-palomar-kernel](https://github.com/jtraverso/cdr-palomar-kernel) |
+| [Asymptotic packing of transitive triples in tournaments](https://github.com/wispiANt/lean-proofs/tree/main/asymptotic-tt3-packing) | wispiANt | The weighted hypergraph rounding lemma of [asymptotic-triangle-packing](https://github.com/jtraverso/asymptotic-triangle-packing) (26 files, unchanged) |
+| [Sarvate–Zhang embedding bounds and exact minima](https://github.com/wispiANt/lean-proofs/tree/main/sarvate-zhang-embedding) | wispiANt | The existence proof for Steiner triple systems in [counting-steiner-triple-systems](https://github.com/jtraverso/counting-steiner-triple-systems) |
+| [solved-conjectures](https://github.com/1337isnot1337/solved-conjectures) | OpenAI Codex and Cinna Davis | The sufficiency direction of the three-square theorem, from [three-squares-gauss-legendre](https://github.com/jtraverso/three-squares-gauss-legendre), used on the exceptions of binary partitions |
+| [LeanMachine](https://github.com/HansBrende/papers/tree/master/lean-machine) | HansBrende | The Tutte–Berge formula of [berge-matching](https://github.com/jtraverso/berge-matching), used for linear storage codes |
+| [trureturing](https://github.com/the-omega-institute/trureturing) | The Omega Institute | 17 files adapted from this work: Menger's theorem, Hamiltonian closure, Brooks' theorem, chordal graphs, cographs and the three-square theorem |
+| [Open Math Agents](https://github.com/lefttosolve2/open-math-agents) | Left to Solve and contributors | Proofs that credit [goldberg-seymour](https://github.com/jtraverso/goldberg-seymour), [vizing](https://github.com/jtraverso/vizing), [berge-matching](https://github.com/jtraverso/berge-matching), [matrix-tree](https://github.com/jtraverso/matrix-tree) and others |
+
+## Cited in
+
+* **Wolfram MathWorld**, results of my own research:
+  [Steiner Triple System](https://mathworld.wolfram.com/SteinerTripleSystem.html),
+  [Triangle Decomposition](https://mathworld.wolfram.com/TriangleDecomposition.html),
+  [Split Graph](https://mathworld.wolfram.com/SplitGraph.html),
+  [Chordal Graph](https://mathworld.wolfram.com/ChordalGraph.html),
+  [Clique Edge Partition Number](https://mathworld.wolfram.com/CliqueEdgePartitionNumber.html),
+  [Tuza's Conjecture](https://mathworld.wolfram.com/TuzasConjecture.html),
+  [Vertex-Transitive Graph](https://mathworld.wolfram.com/Vertex-TransitiveGraph.html),
+  [Steiner System](https://mathworld.wolfram.com/SteinerSystem.html),
+  [Positive Semidefinite Matrix](https://mathworld.wolfram.com/PositiveSemidefiniteMatrix.html),
+  [Lovász Number](https://mathworld.wolfram.com/LovaszNumber.html).
+* **Wolfram MathWorld**, formalizations of results by other authors:
+  [Goldberg–Seymour Theorem](https://mathworld.wolfram.com/Goldberg-SeymourTheorem.html),
+  [Hamilton Decomposition](https://mathworld.wolfram.com/HamiltonDecomposition.html),
+  [Latin Square](https://mathworld.wolfram.com/LatinSquare.html),
+  [Linear Arboricity](https://mathworld.wolfram.com/LinearArboricity.html),
+  [Graph Crossing Number](https://mathworld.wolfram.com/GraphCrossingNumber.html).
+* **Lean Pool: An AI-Maintained Archive of Formalized Mathematics** ([arXiv:2609.25199](https://arxiv.org/abs/2609.25199)),
+  which cites Papers I–III of the Erdős Problem #81 series.
