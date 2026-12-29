@@ -110,8 +110,8 @@ Triangle decompositions of dense graphs with a prescribed family of permitted tr
 
 | Publication | PDF | DOI | Palomar |
 |---|---|---|---|
-| Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
-| Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) |  | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
+| Paper A — [Integral Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/INTEGRAL/01_manuscript/integral_en.pdf) | [10.5281/zenodo.24611003](https://doi.org/10.5281/zenodo.24611003) | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
+| Paper B — [Maximum-Entropy Enumeration of Triangle Decompositions in Dense Simplicial Complexes](details/own-research.md#integral-triangle-decompositions-and-maximum-entropy-enumeration-in-dense-simplicial-complexes) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/ENTROPY/01_manuscript/entropy_en.pdf) | [10.5281/zenodo.24611007](https://doi.org/10.5281/zenodo.24611007) | [PALOMAR-2026-11-28-000103](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-28-000103&version=1) |
 | Paper C — [The Exact Steiner Triple System Codegree Threshold and Stability of the Lee Obstruction](details/own-research.md#the-exact-steiner-triple-system-codegree-threshold-and-stability-of-the-lee-obstruction) | [PDF](https://github.com/jtraverso/dense-triangle-decompositions/blob/main/preprints/RIGIDITY/01_manuscript/rigidity_en.pdf) | [10.5281/zenodo.24788612](https://doi.org/10.5281/zenodo.24788612) | [PALOMAR-2026-12-04-000080](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000080&version=2) (v2) |
 
 ### Dense vertex-transitive graphs series
@@ -395,6 +395,7 @@ provenance records or file headers.
 
 | Project | Author | What it builds on |
 |---|---|---|
+| [The asymptotic Daykin–Häggkvist conjecture](https://github.com/thriller1982/asymptotic-daykin-haggkvist) ([doi:10.5281/zenodo.25702999](https://doi.org/10.5281/zenodo.25702999)) | Qingyong Liu | 151 files of [triangle-decompositions-tripartite](https://github.com/jtraverso/triangle-decompositions-tripartite) (145 unchanged), with the original copyright kept: the transfer from fractional to integral triangle decompositions and the reduction to partial Latin squares, applied to the author's fractional threshold 3/4 |
 | [Exact packing of transitive triples in large tournaments](https://github.com/wispiANt/lean-proofs/tree/main/exact-tt3-packing) | wispiANt | Imports, as Lake dependencies, Theorem T of [Triangle decompositions III](https://github.com/jtraverso/physical-typed-absorption) and [cdr-palomar-kernel](https://github.com/jtraverso/cdr-palomar-kernel) |
 | [Asymptotic packing of transitive triples in tournaments](https://github.com/wispiANt/lean-proofs/tree/main/asymptotic-tt3-packing) | wispiANt | The weighted hypergraph rounding lemma of [asymptotic-triangle-packing](https://github.com/jtraverso/asymptotic-triangle-packing) (26 files, unchanged) |
 | [Sarvate–Zhang embedding bounds and exact minima](https://github.com/wispiANt/lean-proofs/tree/main/sarvate-zhang-embedding) | wispiANt | The existence proof for Steiner triple systems in [counting-steiner-triple-systems](https://github.com/jtraverso/counting-steiner-triple-systems) |
@@ -424,3 +425,18 @@ provenance records or file headers.
   [Graph Crossing Number](https://mathworld.wolfram.com/GraphCrossingNumber.html).
 * **Lean Pool: An AI-Maintained Archive of Formalized Mathematics** ([arXiv:2609.25199](https://arxiv.org/abs/2609.25199)),
   which cites Papers I–III of the Erdős Problem #81 series.
+* **Qingyong Liu**, *A sharp local criterion for fractional triangle decompositions*
+  ([doi:10.5281/zenodo.25658002](https://doi.org/10.5281/zenodo.25658002)), which cites Proposition 1.2 of
+  [Integral Triangle Decompositions in Dense Simplicial Complexes](https://doi.org/10.5281/zenodo.24611003).
+* **Qingyong Liu**, *Fractional triangle decompositions of balanced tripartite graphs*
+  ([doi:10.5281/zenodo.25654564](https://doi.org/10.5281/zenodo.25654564)), whose
+  [repository](https://github.com/thriller1982/fractional-tripartite-triangles) acknowledges the formalization of the
+  tripartite transfer and of the Latin square reduction.
+* **kolinhuang0427**, *Chromatic Index of Split Graphs*
+  ([manuscript](https://github.com/kolinhuang0427/open-math-results/tree/main/targets/johnson-1985-chrind-split)),
+  which relies on the Chen–Shan theorem and cites its formalization,
+  [PALOMAR-2026-12-03-000115](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-03-000115&version=1).
+* **Plasma AI**, [an open record of the Erdős problems](https://github.com/plasma-ai/erdos), which archives and
+  independently replays the formalizations of the
+  [Murty–Simon conjecture](https://github.com/plasma-ai/erdos/tree/main/library/extremal_graph_theory/traverso_gianini_2026_murty_simon_conjecture_lean)
+  and of the [Erdős Problem #81 series](https://github.com/plasma-ai/erdos/tree/main/library/extremal_graph_theory/traverso_gianini_2026_realizability_certificates_erdos_81_bound).
