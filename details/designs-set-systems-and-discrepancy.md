@@ -178,4 +178,14 @@ Palomar: [PALOMAR-2026-11-29-000097](https://palomar-registry.org/entry.html?id=
 
 * Peter Keevash, *The existence of designs II*, arXiv:1802.05900v1 (the only version): Section 5.1, Definitions 5.1 (null) and 5.2 (symmetric characteristic vectors), Lemma 5.4 (oct:lattice); Definitions 2.9 (extendability), 2.14 (adapted), 2.29 (the action on G^(Σ^B)) and 2.33 (symmetric). [free full text](https://arxiv.org/pdf/1802.05900) (arXiv)
 
+## High-girth Steiner triple systems (Kwan–Sah–Sawhney–Simkin)
+
+Palomar: [PALOMAR-2027-01-01-000211](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000211&version=1) (version 1) · code: [jtraverso/high-girth-steiner-triple-systems @ 0d1a1ed](https://github.com/jtraverso/high-girth-steiner-triple-systems/tree/0d1a1ed184181596a6aea40b5c3315ad3afa2d79) · [archived copy](https://github.com/PalomarArchive/jtraverso--high-girth-steiner-triple-systems--2784ad3efaca/tree/palomar/PALOMAR-2027-01-01-000211-v1/0d1a1ed184181596a6aea40b5c3315ad3afa2d79)
+
+**What is proved.** A Lean 4 / Mathlib proof of Theorem 1.1 of Kwan, Sah, Sawhney and Simkin, High-girth Steiner triple systems (Annals of Mathematics 200, 2024; arXiv:2201.04554). KSSS.theorem_1_1: for every natural number g there is a natural number N₀ such that for every N ≥ N₀ with N ≡ 1 or 3 (mod 6) there is a Steiner triple system on N vertices which contains no (j, j − 2)-configuration for any j with 4 ≤ j ≤ g. A Steiner triple system is a set of 3-element subsets of the vertex set such that every 2-element subset is contained in exactly one of them. A (j, j − 2)-configuration is a set of j − 2 distinct triples of the system which together span at most j vertices. The number N₀ is existential and not computed, so nothing is claimed for any particular N. Theorem 1.3 of the paper (a lower bound for the number of such systems) is not claimed.
+
+**Sources.**
+
+* Matthew Kwan, Ashwin Sah, Mehtaab Sawhney, Michael Simkin, *High-girth Steiner triple systems*, Theorem 1.1 (Annals of Mathematics 200 (2024), no. 3, 1059–1156); numbering of arXiv:2201.04554v4. [doi:10.4007/annals.2024.200.3.4](https://doi.org/10.4007/annals.2024.200.3.4) · [free full text](https://arxiv.org/pdf/2201.04554) (arXiv)
+
 [← Back to the list](../README.md)

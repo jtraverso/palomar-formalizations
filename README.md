@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**179 entries:** 38 from my own research and 141 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**180 entries:** 38 from my own research and 142 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -36,7 +36,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Extremal graph theory and Ramsey theory](#extremal-graph-theory-and-ramsey-theory) (7)
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (8)
   * [Decompositions and packings](#decompositions-and-packings) (12)
-  * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (13)
+  * [Designs, set systems and discrepancy](#designs-set-systems-and-discrepancy) (14)
   * [Algebraic and spectral graph theory](#algebraic-and-spectral-graph-theory) (6)
   * [Number theory](#number-theory) (4)
   * [Commutative algebra](#commutative-algebra) (1)
@@ -348,6 +348,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Bicolouring Steiner triple systems (Colbourn–Dinitz–Rosa product, Dinitz–Stinson conditions)](details/designs-set-systems-and-discrepancy.md#bicolouring-steiner-triple-systems-colbourndinitzrosa-product-dinitzstinson-conditions) | Colbourn, Dinitz, Rosa | [PDF](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v6i1r25/pdf) | [10.37236/1457](https://doi.org/10.37236/1457) | [PALOMAR-2026-11-04-000014](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-04-000014&version=1) |
 | [The Frankl–Wilson theorems: modular restricted intersections and the chromatic number of ℝⁿ](details/designs-set-systems-and-discrepancy.md#the-franklwilson-theorems-modular-restricted-intersections-and-the-chromatic-number-of-ℝⁿ) | Frankl, Wilson | — | [10.1007/BF02579457](https://doi.org/10.1007/BF02579457) | [PALOMAR-2026-11-30-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-30-000019&version=1) |
 | [Keevash, The existence of designs II: a counterexample to the symmetric octahedral decomposition lemma (Lemma 5.4, oct:lattice)](details/designs-set-systems-and-discrepancy.md#keevash-the-existence-of-designs-ii-a-counterexample-to-the-symmetric-octahedral-decomposition-lemma-lemma-54-octlattice) | Keevash | [PDF](https://arxiv.org/pdf/1802.05900) | — | [PALOMAR-2026-11-29-000097](https://palomar-registry.org/entry.html?id=PALOMAR-2026-11-29-000097&version=1) |
+| [High-girth Steiner triple systems (Kwan–Sah–Sawhney–Simkin)](details/designs-set-systems-and-discrepancy.md#high-girth-steiner-triple-systems-kwansahsawhneysimkin) | Kwan et al. | [PDF](https://arxiv.org/pdf/2201.04554) | [10.4007/annals.2024.200.3.4](https://doi.org/10.4007/annals.2024.200.3.4) | [PALOMAR-2027-01-01-000211](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000211&version=1) |
 
 ### Algebraic and spectral graph theory
 
