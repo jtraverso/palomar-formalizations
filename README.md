@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**178 entries:** 38 from my own research and 140 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**179 entries:** 38 from my own research and 141 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -31,7 +31,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (36)
   * [Planarity, minors and graph classes](#planarity-minors-and-graph-classes) (13)
   * [Connectivity, orientations and flows](#connectivity-orientations-and-flows) (9)
-  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (13)
+  * [Cycles and Hamiltonicity](#cycles-and-hamiltonicity) (14)
   * [Matchings, factors and polyhedral combinatorics](#matchings-factors-and-polyhedral-combinatorics) (9)
   * [Extremal graph theory and Ramsey theory](#extremal-graph-theory-and-ramsey-theory) (7)
   * [Probabilistic methods and random graphs](#probabilistic-methods-and-random-graphs) (8)
@@ -273,6 +273,7 @@ Grouped by subject. **Authors** are those of the main source.
 | [Edge-disjoint Hamilton cycles in near-bipartite graphs (Csaba–Kühn–Lo–Osthus–Treglown, Theorem 1.3.8)](details/cycles-and-hamiltonicity.md#edge-disjoint-hamilton-cycles-in-near-bipartite-graphs-csabakühnloosthustreglown-theorem-138) | Csaba et al. | [PDF](https://arxiv.org/pdf/1401.4159) | [10.1090/memo/1154](https://doi.org/10.1090/memo/1154) | [PALOMAR-2026-12-11-000031](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000031&version=1) |
 | [Bipartite robust decomposition through fixed special path systems](details/cycles-and-hamiltonicity.md#bipartite-robust-decomposition-through-fixed-special-path-systems) | Chen, McDonald, Shan | [PDF](https://arxiv.org/pdf/2607.02270) | [10.1016/j.jctb.2020.07.007](https://doi.org/10.1016/j.jctb.2020.07.007) | [PALOMAR-2026-12-19-000079](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000079&version=1) |
 | [The 1-factorization and Hamilton decomposition conjectures for large graphs (Csaba–Kühn–Lo–Osthus–Treglown)](details/cycles-and-hamiltonicity.md#the-1-factorization-and-hamilton-decomposition-conjectures-for-large-graphs-csabakühnloosthustreglown) | Csaba et al. | [PDF](https://arxiv.org/pdf/1401.4159) | [10.1090/memo/1154](https://doi.org/10.1090/memo/1154) | [PALOMAR-2026-12-19-000303](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000303&version=1) |
+| [Optimal packings of Hamilton cycles in graphs of high minimum degree (Kühn–Lapinskas–Osthus; Csaba–Kühn–Lo–Osthus–Treglown)](details/cycles-and-hamiltonicity.md#optimal-packings-of-hamilton-cycles-in-graphs-of-high-minimum-degree-kühnlapinskasosthus-csabakühnloosthustreglown) | Kühn, Lapinskas, Osthus | [PDF](https://arxiv.org/pdf/1211.3263) | [10.1017/S0963548312000569](https://doi.org/10.1017/S0963548312000569) | [PALOMAR-2027-01-01-000210](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000210&version=1) |
 
 ### Matchings, factors and polyhedral combinatorics
 
