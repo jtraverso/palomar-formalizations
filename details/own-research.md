@@ -445,6 +445,16 @@ Palomar: [PALOMAR-2026-12-24-000013](https://palomar-registry.org/entry.html?id=
 
 * Juan Pablo Traverso Gianini, *Poisson reserves for marked matchings in networks of K₃,₂ blocks*, Author's manuscript, December 20, 2026, revision 2 for private review. Section 2, Theorem 4.2 and Appendix B.
 
+## The factorial reserve for marked networks with at least 48 blocks
+
+Palomar: [PALOMAR-2027-01-01-000212](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000212&version=1) (version 1) · code: [jtraverso/poisson-reserves-stability @ eb967ca](https://github.com/jtraverso/poisson-reserves-stability/tree/eb967ca0292b4018aec0855c6df877d728b6ef6e) · [archived copy](https://github.com/PalomarArchive/jtraverso--poisson-reserves-stability--57c1670dcd89/tree/palomar/PALOMAR-2027-01-01-000212-v1/eb967ca0292b4018aec0855c6df877d728b6ef6e)
+
+**What is proved.** We compare coefficients of a random matching polynomial with the Poisson coefficients. For a finite output law μ, nonnegative edge loads w and intensity Λ, a factorial reserve γ through rank r means that μ is a probability weight and that the coefficient J_j of z^j in the mean of the product of (1+z w_e) over selected edges is at most Λ^j/j! times C_j(γ) = ∏_{0≤a<j}(1−aγ) for every j≤r. Coefficients above r vanish for arbitrary real loads. The intensity uses the exact output marginals. In the marked model all edge, block, row and bank types are finite with decidable equality in a common universe. The network has s≥1 complete K₃,₂ blocks and a physical vertex embedding into a bank with d+1 vertices, d odd and d≥5, and a nonempty type of bank states. Both parameters range over [0,1]. The laws are the finite weights and output maps in the Challenge. The library imports the uniform matching inclusion mass from the registered dependency. (1) canonicalEdge_row_injective. For any complete physical incidence, any family of block injection states and any fixed block, the two canonical edges have distinct rows. The row map on the Boolean labels of the two private columns is injective. (2) large_block_reserves. For every allowed network with 48 ≤ s and every allowed bank, both marked laws admit a factorial reserve of (18351/200000)/s through rank 2s at every time or intensity in [0,1]. The theorem holds in every universe.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, *Poisson reserves for marked matchings in networks of K₃,₂ blocks*, Author's manuscript, December 20, 2026, revision 2 for private review. Sections 2 and 4, atlas range of Theorem 3.1, and Appendix B.
+
 ## The Lovász theta number of generalized Mycielski graphs
 
 Palomar: [PALOMAR-2026-12-10-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000019&version=1) (version 1) · code: [jtraverso/generalized-mycielski-theta @ 0ac5418](https://github.com/jtraverso/generalized-mycielski-theta/tree/0ac5418264004c8cffe21752dff0206695460e2e/palomar/v1.0) · [archived copy](https://github.com/PalomarArchive/jtraverso--generalized-mycielski-theta--4532ea2404a9/tree/palomar/PALOMAR-2026-12-10-000019-v1/0ac5418264004c8cffe21752dff0206695460e2e)

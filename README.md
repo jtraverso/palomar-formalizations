@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**177 entries:** 37 from my own research and 140 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**178 entries:** 38 from my own research and 140 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,7 +10,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 > **A request.** I would like to post my own preprints on arXiv (math.CO). If you are an arXiv author eligible to endorse in math.CO and you find this library or my preprints of value, I would be very grateful if you could endorse me at <https://arxiv.org/auth/endorse?x=N8V4R6> (endorsement code `N8V4R6`). An endorsement only confirms that the work is appropriate for the subject area; it is not a review of the results. Thank you!
 
-This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (37 entries) comes from my own research, listed first below.
+This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (38 entries) comes from my own research, listed first below.
 
 ## Contents
 
@@ -24,7 +24,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Dense vertex-transitive graphs series](#dense-vertex-transitive-graphs-series) (1)
   * [Tuza's conjecture series](#tuzas-conjecture-series) (2)
   * [Positive semidefinite completion and graph optimization series](#positive-semidefinite-completion-and-graph-optimization-series) (4)
-  * [Poisson bounds for marked matchings](#poisson-bounds-for-marked-matchings) (2)
+  * [Poisson bounds for marked matchings](#poisson-bounds-for-marked-matchings) (3)
   * [Individual papers and notes](#individual-papers-and-notes) (6)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (9)
@@ -150,6 +150,7 @@ Comparisons of the number of marked edges in a random matching with a Poisson va
 |---|---|---|---|
 | Paper — [Poisson Bounds for Marked Matchings and the Optimal Retained Mass](details/own-research.md#poisson-bounds-for-marked-matchings-and-the-optimal-retained-mass) | [PDF](https://github.com/jtraverso/poisson-matchings/blob/main/publication/preprint-1.0-formal-20261212/01_manuscript/poisson-matchings-en.pdf) | [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502) | [PALOMAR-2026-12-11-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000022&version=2) (v2) |
 | Paper — [Poisson Reserves for Marked Matchings in Networks of K₃,₂ Blocks](details/own-research.md#the-exact-factorial-reserve-for-two-marked-blocks-and-an-eight-vertex-bank) | [PDF](https://github.com/jtraverso/poisson-reserves-stability/blob/main/preprints/POISSON_RESERVES/01_manuscript/poisson_reserves_en.pdf) | [10.5281/zenodo.25700866](https://doi.org/10.5281/zenodo.25700866) | [PALOMAR-2026-12-24-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000013&version=1) |
+| Paper, further formal part — [The factorial reserve for marked networks with at least 48 blocks](details/own-research.md#the-factorial-reserve-for-marked-networks-with-at-least-48-blocks) | [PDF](https://github.com/jtraverso/poisson-reserves-stability/blob/main/preprints/POISSON_RESERVES/01_manuscript/poisson_reserves_en.pdf) | [10.5281/zenodo.25700866](https://doi.org/10.5281/zenodo.25700866) | [PALOMAR-2027-01-01-000212](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000212&version=1) |
 
 ### Individual papers and notes
 
