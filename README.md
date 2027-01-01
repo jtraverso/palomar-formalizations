@@ -149,7 +149,7 @@ Comparisons of the number of marked edges in a random matching with a Poisson va
 | Publication | PDF | DOI | Palomar |
 |---|---|---|---|
 | Paper — [Poisson Bounds for Marked Matchings and the Optimal Retained Mass](details/own-research.md#poisson-bounds-for-marked-matchings-and-the-optimal-retained-mass) | [PDF](https://github.com/jtraverso/poisson-matchings/blob/main/publication/preprint-1.0-formal-20261212/01_manuscript/poisson-matchings-en.pdf) | [10.5281/zenodo.24954502](https://doi.org/10.5281/zenodo.24954502) | [PALOMAR-2026-12-11-000022](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000022&version=2) (v2) |
-| Paper — [Poisson Reserves for Marked Matchings in Networks of K₃,₂ Blocks](details/own-research.md#the-exact-factorial-reserve-for-two-marked-blocks-and-an-eight-vertex-bank) | [PDF](https://github.com/jtraverso/poisson-reserves-stability/blob/main/preprints/POISSON_RESERVES/01_manuscript/poisson_reserves_en.pdf) |  | [PALOMAR-2026-12-24-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000013&version=1) |
+| Paper — [Poisson Reserves for Marked Matchings in Networks of K₃,₂ Blocks](details/own-research.md#the-exact-factorial-reserve-for-two-marked-blocks-and-an-eight-vertex-bank) | [PDF](https://github.com/jtraverso/poisson-reserves-stability/blob/main/preprints/POISSON_RESERVES/01_manuscript/poisson_reserves_en.pdf) | [10.5281/zenodo.25700866](https://doi.org/10.5281/zenodo.25700866) | [PALOMAR-2026-12-24-000013](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-24-000013&version=1) |
 
 ### Individual papers and notes
 

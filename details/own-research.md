@@ -481,8 +481,6 @@ Palomar: [PALOMAR-2026-12-14-000001](https://palomar-registry.org/entry.html?id=
 
 * Juan Pablo Traverso Gianini, *A Quadratic Model with Strict Normal Crossings for an Explicit Toric Pencil*, Existential form of Theorem 2.1 and Proposition 4.1 in 01_manuscript/note-en.pdf.
 
-[← Back to the list](../README.md)
-
 ## Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs
 
 Palomar: [PALOMAR-2027-01-01-000172](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000172&version=1) (version 1) · code: [jtraverso/two-precolored-stars-lean @ 528536f](https://github.com/jtraverso/two-precolored-stars-lean/tree/528536f4338d88be5468394401bcb981fd2f3142) · [archived copy](https://github.com/PalomarArchive/jtraverso--two-precolored-stars-lean--f0da307fbcb8/tree/palomar/PALOMAR-2027-01-01-000172-v1/528536f4338d88be5468394401bcb981fd2f3142)
@@ -493,8 +491,6 @@ Palomar: [PALOMAR-2027-01-01-000172](https://palomar-registry.org/entry.html?id=
 
 * Juan Pablo Traverso Gianini, [Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs](https://github.com/jtraverso/two-precolored-stars/blob/main/01_manuscript/stars-en.pdf), Preprint 1.0.
 
-[← Back to the list](../README.md)
-
 ## Omni-stabilization of clique decompositions with optimal recourse
 
 Palomar: [PALOMAR-2027-01-01-000178](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000178&version=1) (version 1) · code: [jtraverso/omni-stabilization-lean @ e95585e](https://github.com/jtraverso/omni-stabilization-lean/tree/e95585e0e9b55c1eb592ce08c6d0ef7961c91e1f) · [archived copy](https://github.com/PalomarArchive/jtraverso--omni-stabilization-lean--95fe98248546/tree/palomar/PALOMAR-2027-01-01-000178-v1/e95585e0e9b55c1eb592ce08c6d0ef7961c91e1f)
@@ -504,8 +500,6 @@ Palomar: [PALOMAR-2027-01-01-000178](https://palomar-registry.org/entry.html?id=
 **Sources.**
 
 * Juan Pablo Traverso Gianini, [Omni-stabilization of clique decompositions with optimal recourse](https://github.com/jtraverso/omni-stabilization/blob/main/01_manuscript/omni-en.pdf), Preprint 1.0.
-
-[← Back to the list](../README.md)
 
 ## A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs
 
