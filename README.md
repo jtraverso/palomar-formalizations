@@ -2,7 +2,7 @@
 
 Computer-checked proofs, written in [Lean 4](https://lean-lang.org) with the [Mathlib](https://github.com/leanprover-community/mathlib4) library, by **Juan Pablo Traverso Gianini**. Every entry below has been accepted by the [Palomar registry](https://palomar-registry.org), which keeps the exact statements, the proofs and the record of their verification.
 
-**174 entries:** 34 from my own research and 140 formalizations of results by other authors, mostly in graph theory and combinatorics.
+**177 entries:** 37 from my own research and 140 formalizations of results by other authors, mostly in graph theory and combinatorics.
 
 In the tables, the title leads to a page with the details of the entry (what is proved, the sources, the code); **Paper** opens a free copy of the original paper when there is one; **DOI** is the publisher's link; **Palomar** is the registered entry.
 
@@ -10,7 +10,7 @@ In the tables, the title leads to a page with the details of the entry (what is 
 
 > **A request.** I would like to post my own preprints on arXiv (math.CO). If you are an arXiv author eligible to endorse in math.CO and you find this library or my preprints of value, I would be very grateful if you could endorse me at <https://arxiv.org/auth/endorse?x=N8V4R6> (endorsement code `N8V4R6`). An endorsement only confirms that the work is appropriate for the subject area; it is not a review of the results. Thank you!
 
-This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (34 entries) comes from my own research, listed first below.
+This list started with the formalizations behind my preprint series on Erdős Problem #81 ([erdos-81-chordal-clique-partitions](https://github.com/jtraverso/erdos-81-chordal-clique-partitions)). It has since grown into a broader library of machine-checked results: most entries formalize classical and recent theorems of other authors in graph theory and combinatorics, and a growing part (37 entries) comes from my own research, listed first below.
 
 ## Contents
 
@@ -25,7 +25,7 @@ This list started with the formalizations behind my preprint series on Erdős Pr
   * [Tuza's conjecture series](#tuzas-conjecture-series) (2)
   * [Positive semidefinite completion and graph optimization series](#positive-semidefinite-completion-and-graph-optimization-series) (4)
   * [Poisson bounds for marked matchings](#poisson-bounds-for-marked-matchings) (2)
-  * [Individual papers and notes](#individual-papers-and-notes) (3)
+  * [Individual papers and notes](#individual-papers-and-notes) (6)
 * [Results by other authors](#results-by-other-authors)
   * [Vertex colouring](#vertex-colouring) (9)
   * [Edge colouring and list colouring](#edge-colouring-and-list-colouring) (36)
@@ -160,6 +160,9 @@ Papers and research notes that do not belong to a series.
 | Paper — [The Lovász Theta Number of Generalized Mycielski Graphs](details/own-research.md#the-lovász-theta-number-of-generalized-mycielski-graphs) | [PDF](https://github.com/jtraverso/generalized-mycielski-theta/blob/main/preprints/MYCIELSKI/01_manuscript/mycielski_theta_en.pdf) | [10.5281/zenodo.24749843](https://doi.org/10.5281/zenodo.24749843) | [PALOMAR-2026-12-10-000019](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000019&version=1) |
 | Paper — [Weighted Edge Recoloring and 1-Factorization across a Cut](details/own-research.md#weighted-edge-recoloring-and-1-factorization-across-a-cut) | [PDF](https://github.com/jtraverso/weighted-edge-recoloring/blob/main/preprints/WECR/01_manuscript/WECR_preprint_v1.0_en.pdf) | [10.5281/zenodo.24521352](https://doi.org/10.5281/zenodo.24521352) | [PALOMAR-2026-12-10-000044](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000044&version=1) |
 | Research note — [A Quadratic Model with Strict Normal Crossings for an Explicit Toric Pencil](details/own-research.md#a-quadratic-model-with-strict-normal-crossings-for-an-explicit-toric-pencil) | [PDF](https://github.com/jtraverso/e11-quadratic-central-fiber-palomar/blob/main/01_manuscript/note-en.pdf) |  | [PALOMAR-2026-12-14-000001](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-14-000001&version=1) |
+| Paper — [Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs](details/own-research.md#extending-two-precolored-stars-in-4-regular-bipartite-multigraphs) | [PDF](https://github.com/jtraverso/two-precolored-stars/blob/main/01_manuscript/stars-en.pdf) | [10.5281/zenodo.25645081](https://doi.org/10.5281/zenodo.25645081) | [PALOMAR-2027-01-01-000172](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000172&version=1) |
+| Paper — [Omni-stabilization of clique decompositions with optimal recourse](details/own-research.md#omni-stabilization-of-clique-decompositions-with-optimal-recourse) | [PDF](https://github.com/jtraverso/omni-stabilization/blob/main/01_manuscript/omni-en.pdf) | [10.5281/zenodo.25668494](https://doi.org/10.5281/zenodo.25668494) | [PALOMAR-2027-01-01-000178](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000178&version=1) |
+| Paper — [A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs](details/own-research.md#a-one-vertex-threshold-for-rounding-clique-partitions-of-split-graphs) | [PDF](https://github.com/jtraverso/split-clique-rounding/blob/main/01_manuscript/support-en.pdf) | [10.5281/zenodo.25645822](https://doi.org/10.5281/zenodo.25645822) | [PALOMAR-2027-01-01-000179](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000179&version=1) |
 
 ## Results by other authors
 

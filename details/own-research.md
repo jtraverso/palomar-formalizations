@@ -482,3 +482,39 @@ Palomar: [PALOMAR-2026-12-14-000001](https://palomar-registry.org/entry.html?id=
 * Juan Pablo Traverso Gianini, *A Quadratic Model with Strict Normal Crossings for an Explicit Toric Pencil*, Existential form of Theorem 2.1 and Proposition 4.1 in 01_manuscript/note-en.pdf.
 
 [← Back to the list](../README.md)
+
+## Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs
+
+Palomar: [PALOMAR-2027-01-01-000172](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000172&version=1) (version 1) · code: [jtraverso/two-precolored-stars-lean @ 528536f](https://github.com/jtraverso/two-precolored-stars-lean/tree/528536f4338d88be5468394401bcb981fd2f3142) · [archived copy](https://github.com/PalomarArchive/jtraverso--two-precolored-stars-lean--f0da307fbcb8/tree/palomar/PALOMAR-2027-01-01-000172-v1/528536f4338d88be5468394401bcb981fd2f3142)
+
+**What is proved.** When deleting the centers of two adjacent stars joined by a single edge leaves a connected interior, at least two permutations of each parity extend. Exactly four extend if and only if a bridge separates the ports into mixed triples. Simple examples attain four, five, and six.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, [Extending Two Precolored Stars in 4-Regular Bipartite Multigraphs](https://github.com/jtraverso/two-precolored-stars/blob/main/01_manuscript/stars-en.pdf), Preprint 1.0.
+
+[← Back to the list](../README.md)
+
+## Omni-stabilization of clique decompositions with optimal recourse
+
+Palomar: [PALOMAR-2027-01-01-000178](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000178&version=1) (version 1) · code: [jtraverso/omni-stabilization-lean @ e95585e](https://github.com/jtraverso/omni-stabilization-lean/tree/e95585e0e9b55c1eb592ce08c6d0ef7961c91e1f) · [archived copy](https://github.com/PalomarArchive/jtraverso--omni-stabilization-lean--95fe98248546/tree/palomar/PALOMAR-2027-01-01-000178-v1/e95585e0e9b55c1eb592ce08c6d0ef7961c91e1f)
+
+**What is proved.** A single selector serves all divisible leftovers of a finite uniform reservoir. In the free model the reserve and catalog have linear size and bounded load. If d edges change, at most C d log₂(2 + |X|/d) cliques change for d positive. The constant depends only on the two uniformity parameters.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, [Omni-stabilization of clique decompositions with optimal recourse](https://github.com/jtraverso/omni-stabilization/blob/main/01_manuscript/omni-en.pdf), Preprint 1.0.
+
+[← Back to the list](../README.md)
+
+## A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs
+
+Palomar: [PALOMAR-2027-01-01-000179](https://palomar-registry.org/entry.html?id=PALOMAR-2027-01-01-000179&version=1) (version 1) · code: [jtraverso/split-clique-rounding-lean @ 7b9fd8c](https://github.com/jtraverso/split-clique-rounding-lean/tree/7b9fd8c65d4f57ffc4d0961227470e747921ce67) · [archived copy](https://github.com/PalomarArchive/jtraverso--split-clique-rounding-lean--a2f106deec61/tree/palomar/PALOMAR-2027-01-01-000179-v1/7b9fd8c65d4f57ffc4d0961227470e747921ce67)
+
+**What is proved.** For a sequence of connected split graphs, the cost of rounding within the optimal fractional support, divided by the edge count, tends to zero at the minimum block size R and to one half at R + 1. Here R²/n tends to one. The rounding problem still permits individual edges.
+
+**Sources.**
+
+* Juan Pablo Traverso Gianini, [A One-Vertex Threshold for Rounding Clique Partitions of Split Graphs](https://github.com/jtraverso/split-clique-rounding/blob/main/01_manuscript/support-en.pdf), Preprint 1.0.
+
+[← Back to the list](../README.md)
